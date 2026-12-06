@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trip Guide — Seyahat Planlayıcı</title>
+<meta name="description" content="Trip Guide: 200+ şehir, kişisel rota, yerel lezzetler ve bütçe takibi. Seyahat planlarınız cihazınızda, çevrimdışı da yanınızda.">
+<meta name="theme-color" content="#0B2E4A">
+<style>
+  :root {
+    --ink:#15212B; --muted:#60707E; --cream:#F7F3EC; --paper:#FBF8F3;
+    --teal:#1B5E8C; --teal-deep:#0B2E4A; --coral:#D97757; --gold:#C6952B;
+    --line:#E5DED1;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin:0; background:var(--cream); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  a { color:var(--teal); }
+  .wrap { max-width:900px; margin:0 auto; padding:0 22px; }
+  header {
+    background:
+      radial-gradient(700px 340px at 110% -10%, rgba(217,119,87,.18), transparent 60%),
+      radial-gradient(620px 320px at -10% 0%, rgba(27,94,140,.16), transparent 60%),
+      linear-gradient(180deg,#FBF8F3,#F7F3EC);
+    border-bottom:1px solid var(--line);
+    overflow:hidden;
+  }
+  .bar { display:flex; align-items:center; gap:14px; padding:26px 0 0; }
+  .mark {
+    width:42px; height:42px; border-radius:13px; flex:none;
+    background:linear-gradient(145deg,var(--teal),var(--teal-deep));
+    color:#fff; font-weight:800; font-size:15px; letter-spacing:.5px;
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 8px 20px rgba(11,46,74,.22);
+  }
+  .brand { font-size:13px; font-weight:800; letter-spacing:2.6px; color:var(--teal); }
+  .brand small { display:block; font-size:10px; letter-spacing:2px; color:var(--muted); font-weight:700; margin-top:2px; }
+  .hero { padding:56px 0 64px; position:relative; }
+  .pill {
+    display:inline-flex; align-items:center; gap:7px;
+    font-size:11px; font-weight:800; letter-spacing:1.6px; text-transform:uppercase;
+    color:var(--teal); background:#E3EEF8; border-radius:999px; padding:7px 13px;
+  }
+  .pill::before { content:""; width:7px; height:7px; border-radius:50%; background:var(--coral); }
+  h1 {
+    font-size:clamp(40px,7vw,68px); line-height:1.02; letter-spacing:-.03em;
+    margin:18px 0 16px; max-width:680px;
+  }
+  h1 span { color:var(--coral); }
+  .lead { color:var(--muted); font-size:clamp(16px,2.2vw,19px); max-width:610px; margin:0 0 28px; }
+  .actions { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+  .btn {
+    display:inline-flex; align-items:center; gap:10px; text-decoration:none;
+    font-size:14px; font-weight:700; padding:13px 20px; border-radius:13px;
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .btn:hover { transform:translateY(-1px); }
+  .btn-primary {
+    background:linear-gradient(145deg,var(--teal),var(--teal-deep)); color:#fff;
+    box-shadow:0 10px 24px rgba(11,46,74,.22);
+  }
+  .btn-ghost { background:rgba(255,255,255,.72); color:var(--teal-deep); border:1px solid var(--line); }
+  .btn svg { flex:none; }
+  .route {
+    position:absolute; right:-40px; top:70px; width:340px; max-width:38%;
+    opacity:.9; pointer-events:none;
+  }
+  main { padding:44px 0 20px; }
+  .facts { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:0 0 34px; }
+  .fact {
+    background:var(--paper); border:1px solid var(--line); border-radius:18px;
+    padding:20px 20px 18px;
+  }
+  .fact .num { font-size:24px; font-weight:800; letter-spacing:-.02em; color:var(--teal-deep); display:block; margin-bottom:4px; }
+  .fact b { display:block; font-size:13px; margin-bottom:3px; }
+  .fact span { font-size:12.5px; color:var(--muted); }
+  .card {
+    background:var(--paper); border:1px solid var(--line); border-radius:20px;
+    padding:24px 26px; margin:0 0 18px;
+  }
+  .card h2 { font-size:17px; letter-spacing:-.01em; margin:0 0 8px; }
+  .card p { margin:0; font-size:14.5px; color:var(--muted); }
+  footer {
+    margin-top:40px; padding:24px 0 40px; border-top:1px solid var(--line);
+    color:var(--muted); font-size:12.5px; display:flex; justify-content:space-between;
+    gap:14px; flex-wrap:wrap;
+  }
+  footer a { color:var(--teal); text-decoration:none; }
+  @media (max-width:700px) {
+    .route { display:none; }
+    .hero { padding:44px 0 48px; }
+    .facts { grid-template-columns:1fr; }
+    .card { padding:20px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="bar">
+      <div class="mark">TG</div>
+      <div class="brand">TRIP GUIDE<small>SEYAHAT PLANLAYICI</small></div>
+    </div>
+    <div class="hero">
+      <span class="pill">Google Play'de yayında</span>
+      <h1>Her yolculuk, <span>iyi bir planla</span> başlar.</h1>
+      <p class="lead">200+ şehir, sana özel rotalar, yerel lezzetler ve ortak bütçe takibi. Planların cihazında kalır, internet olmadan da yanında.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.roiteam.tripmate" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 3.5v17c0 .6.7 1 1.2.7l14-8.5c.5-.3.5-1 0-1.3l-14-8.5c-.5-.3-1.2 0-1.2.6Z" fill="currentColor"/>
+          </svg>
+          Google Play'den indir
+        </a>
+        <a class="btn btn-ghost" href="privacy/">Gizlilik Politikası</a>
+      </div>
+      <svg class="route" viewBox="0 0 340 300" fill="none" aria-hidden="true">
+        <path d="M28 262C70 206 42 168 96 146c48-20 60 6 102-24 40-29 28-66 88-82" stroke="#1B5E8C" stroke-opacity=".22" stroke-width="3" stroke-dasharray="7 9" stroke-linecap="round"/>
+        <circle cx="28" cy="262" r="8" fill="#D97757"/>
+        <circle cx="96" cy="146" r="6" fill="#1B5E8C"/>
+        <circle cx="198" cy="122" r="6" fill="#1B5E8C"/>
+        <circle cx="286" cy="40" r="9" fill="#C6952B"/>
+        <circle cx="286" cy="40" r="17" stroke="#C6952B" stroke-opacity=".3" stroke-width="2"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="facts">
+    <div class="fact"><span class="num">200+</span><b>Şehir rehberi</b><span>Görülecek yerler, yeme-içme ve pratik bilgiler.</span></div>
+    <div class="fact"><span class="num">Offline</span><b>Planın yanında</b><span>Kaydettiğin rota cihazında, internet gerekmez.</span></div>
+    <div class="fact"><span class="num">₺</span><b>Bütçe kontrolü</b><span>Grup harcamalarını tek yerden takip et.</span></div>
+  </div>
+
+  <section class="card">
+    <h2>Bu site ne için var?</h2>
+    <p>Trip Guide'ın resmî geliştirici sayfasıdır. Uygulama ve reklam ortaklıklarıyla ilgili bilgiler burada yayınlanır; <a href="app-ads.txt">app-ads.txt</a> dosyası da bu alan adının kökünde barındırılır.</p>
+  </section>
+
+  <section class="card">
+    <h2>İletişim</h2>
+    <p>Soru, geri bildirim ve destek için <a href="mailto:onur.ciner@hotmail.com">onur.ciner@hotmail.com</a> adresine yazabilirsin.</p>
+  </section>
+
+  <footer>
+    <span>© 2026 Trip Guide · com.roiteam.tripmate</span>
+    <span><a href="privacy/">Gizlilik Politikası</a> · Roiteam</span>
+  </footer>
+</main>
+</body>
+</html>
