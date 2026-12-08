@@ -178,9 +178,9 @@
 .app-hero__name .eyebrow__dot { background: var(--page-accent-2); box-shadow: 0 0 0 5px color-mix(in srgb, var(--page-accent-2) 14%, transparent); }
 .app-hero h1 {
   margin: 0;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: clamp(3.4rem, 6.6vw, 6.2rem);
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: -0.058em;
   line-height: 0.9;
 }
@@ -188,11 +188,10 @@
   max-width: 14ch;
   margin-bottom: 22px;
   color: var(--page-accent);
-  font-family: var(--font-serif);
-  font-size: clamp(1.7rem, 3.2vw, 2.55rem);
-  font-style: italic;
-  font-weight: 400;
-  letter-spacing: -0.035em;
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  font-weight: 600;
+  letter-spacing: -0.045em;
   line-height: 1.1;
 }
 .app-page--insta .app-hero__tagline { color: #ef73ad; }
@@ -373,9 +372,9 @@
 }
 .stat b {
   color: var(--page-ink);
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: clamp(1.9rem, 3.4vw, 2.8rem);
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: -0.045em;
   line-height: 1;
 }
@@ -415,17 +414,16 @@
 }
 .app-section__kicker b {
   color: var(--page-accent);
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 13px;
-  font-style: italic;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0;
 }
 .app-section h2 {
   max-width: 17ch;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: clamp(2.2rem, 4.3vw, 3.7rem);
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: -0.048em;
   line-height: 1;
 }
@@ -468,9 +466,8 @@
   margin-bottom: auto;
   padding-bottom: 22px;
   color: var(--page-accent);
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 12px;
-  font-style: italic;
   letter-spacing: 0.03em;
 }
 .feature-card h3 {
@@ -609,9 +606,9 @@
 .privacy-band__seal svg { width: 22px; height: 22px; }
 .privacy-band h2 {
   margin-bottom: 5px;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: clamp(1.4rem, 2.4vw, 2rem);
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: -0.035em;
   line-height: 1.1;
 }
@@ -643,7 +640,7 @@
 .faq summary::after {
   content: "+";
   color: var(--page-accent);
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 22px;
   font-weight: 400;
   line-height: 1;
@@ -679,9 +676,9 @@
 .app-cta h2 {
   max-width: 18ch;
   margin: 0 auto 12px;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: clamp(2rem, 4vw, 3.4rem);
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: -0.05em;
   line-height: 1;
 }
@@ -728,9 +725,8 @@
   place-items: center;
   border: 1px solid var(--page-line-strong);
   border-radius: 50%;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 11px;
-  font-style: italic;
 }
 
 /* Footer on app pages */

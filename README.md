@@ -38,7 +38,7 @@ Eski bağlantılar korunur:
 │   │   ├── app.css               # Uygulama tanıtım sayfaları
 │   │   └── privacy.css           # Gizlilik dokümanları
 │   ├── js/site.js                # Menü, scroll animasyonları, galeri, TOC
-│   ├── fonts/                    # Yerel Fraunces + Manrope dosyaları
+│   ├── fonts/                    # Yerel Sora + Manrope dosyaları
 │   └── img/                      # Favicon, apple-touch-icon, OG görseli
 │
 ├── tripmate/                     # Trip Guide modülü
@@ -206,7 +206,7 @@ bölümünde **Enforce HTTPS** açık olmalıdır.
 
 ## Tasarım notları
 
-- **Tipografi:** Fraunces (başlıklar, italik vurgular) + Manrope (metin).
+- **Tipografi:** Sora (başlıklar, düz ve net) + Manrope (metin).
   Fontlar `assets/fonts/` altında yerel olarak barındırılır.
 - **Palet:** gece siyahı (`#080808`), sıcak kırık beyaz (`#f4efe6`),
   amber (`#e07a5f`), Trip Guide için derin petrol mavisi, InstaSave için

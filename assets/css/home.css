@@ -55,13 +55,13 @@ body.home::after {
   gap: clamp(32px, 5vw, 70px);
 }
 .hero h1 {
-  max-width: 11.4ch;
+  max-width: 100%;
   margin: 26px 0 26px;
-  font-family: var(--font-serif);
-  font-size: clamp(3.65rem, 7.4vw, 6.7rem);
-  font-weight: 500;
-  letter-spacing: -0.058em;
-  line-height: 0.93;
+  font-family: var(--font-display);
+  font-size: clamp(3.2rem, 5.55vw, 5.1rem);
+  font-weight: 600;
+  letter-spacing: -0.055em;
+  line-height: 0.95;
 }
 .hero h1 em {
   display: inline-block;
@@ -165,11 +165,10 @@ body.home::after {
   background: rgba(255, 255, 255, 0.035);
   box-shadow: 0 18px 50px rgba(0, 0, 0, 0.28);
   color: rgba(244, 239, 230, 0.58);
-  font-family: var(--font-serif);
-  font-size: clamp(2.1rem, 3.8vw, 3.2rem);
-  font-style: italic;
-  font-weight: 400;
-  letter-spacing: -0.09em;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.4vw, 2.9rem);
+  font-weight: 600;
+  letter-spacing: -0.05em;
   line-height: 1;
   -webkit-backdrop-filter: blur(5px);
   backdrop-filter: blur(5px);
@@ -355,17 +354,16 @@ body.home::after {
   border: 1px solid var(--line-strong);
   border-radius: 50%;
   color: var(--coral-deep);
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 13px;
-  font-style: italic;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0;
 }
 .section-head h2 {
   max-width: 15ch;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: clamp(2.7rem, 5.2vw, 4.8rem);
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: -0.052em;
   line-height: 0.98;
 }
@@ -605,9 +603,9 @@ body.home::after {
 .app-card__title {
   margin-bottom: 9px;
   color: var(--ink);
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: clamp(1.7rem, 2.4vw, 2.05rem);
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: -0.045em;
   line-height: 1;
 }
@@ -681,10 +679,9 @@ body.home::after {
   right: -10px;
   bottom: -38px;
   color: rgba(255, 255, 255, 0.035);
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 140px;
-  font-style: italic;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: -0.1em;
   line-height: 1;
   pointer-events: none;
@@ -708,9 +705,8 @@ body.home::after {
   border: 1px dashed var(--line-strong);
   border-radius: 18px;
   color: var(--muted);
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 26px;
-  font-style: italic;
 }
 .app-card--soon .app-card__footer { z-index: 3; }
 .app-card--soon .app-card__link {
@@ -745,9 +741,9 @@ body.home::after {
   align-items: start;
 }
 .approach__quote {
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: clamp(2.5rem, 4.6vw, 4.4rem);
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: -0.05em;
   line-height: 1.02;
 }
@@ -784,9 +780,8 @@ body.home::after {
   gap: 12px;
   margin-top: 4px;
   color: var(--ink-2);
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 24px;
-  font-style: italic;
 }
 .approach__signature::before {
   content: "";
@@ -809,9 +804,8 @@ body.home::after {
   display: block;
   margin-bottom: 20px;
   color: var(--coral-deep);
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 13px;
-  font-style: italic;
   letter-spacing: 0.02em;
 }
 .principle h3 {
@@ -865,9 +859,9 @@ body.home::after {
 .contact-panel h2 {
   max-width: 12ch;
   margin: 24px 0 22px;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: clamp(2.8rem, 6vw, 5.7rem);
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: -0.058em;
   line-height: 0.96;
 }
@@ -886,7 +880,7 @@ body.home::after {
   padding-bottom: 9px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.22);
   color: var(--ink);
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: clamp(1.25rem, 3vw, 2.1rem);
   letter-spacing: -0.03em;
   line-height: 1.2;
@@ -959,15 +953,15 @@ body.home::after {
   display: block;
   margin-bottom: 10px;
   color: var(--coral);
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: clamp(5rem, 15vw, 11rem);
-  font-style: italic;
+  font-weight: 700;
   letter-spacing: -0.08em;
   line-height: 0.8;
 }
 .notfound h1 {
   margin-bottom: 16px;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: clamp(2.4rem, 5vw, 4.2rem);
   letter-spacing: -0.05em;
   line-height: 1;
