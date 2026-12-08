@@ -3,21 +3,55 @@
    ========================================================================== */
 
 .app-page {
-  --page-bg: #f7f3ec;
-  --page-ink: #0b2e4a;
-  --page-muted: #5e6c76;
-  --page-line: rgba(11, 46, 74, 0.14);
-  --page-line-strong: rgba(11, 46, 74, 0.27);
-  --page-card: #fffdf8;
-  --page-accent: #1b5e8c;
-  --page-accent-2: #d97757;
-  --page-wash: #e4f0f7;
-  --header-bg: rgba(247, 243, 236, 0.82);
+  --paper: #09090a;
+  --paper-2: #121214;
+  --paper-3: #19191c;
+  --ink: #f4efe6;
+  --ink-2: #d9d3c8;
+  --muted: #9d978c;
+  --line: rgba(255, 255, 255, 0.12);
+  --line-strong: rgba(255, 255, 255, 0.25);
+
+  --page-bg: #080808;
+  --page-ink: #f4efe6;
+  --page-muted: #9d978c;
+  --page-line: rgba(255, 255, 255, 0.12);
+  --page-line-strong: rgba(255, 255, 255, 0.25);
+  --page-card: #111112;
+  --page-accent: #e07a5f;
+  --page-accent-2: #e5b567;
+  --page-wash: rgba(224, 122, 95, 0.12);
+  --header-bg: rgba(8, 8, 8, 0.8);
+  color-scheme: dark;
   background: var(--page-bg);
   color: var(--page-ink);
 }
 .app-page .site-header { background: var(--header-bg); }
 .app-page .site-header.is-scrolled { background: var(--header-bg); }
+
+.app-page--trip {
+  --paper: #071a24;
+  --paper-2: #0b2431;
+  --paper-3: #103040;
+  --ink: #f4efe6;
+  --ink-2: #dce5e8;
+  --muted: #a9b8c0;
+  --line: rgba(255, 255, 255, 0.14);
+  --line-strong: rgba(255, 255, 255, 0.27);
+
+  --page-bg: #071a24;
+  --page-ink: #f4efe6;
+  --page-muted: #a9b8c0;
+  --page-line: rgba(255, 255, 255, 0.14);
+  --page-line-strong: rgba(255, 255, 255, 0.27);
+  --page-card: #0b2431;
+  --page-accent: #8ecae6;
+  --page-accent-2: #e8a87c;
+  --page-wash: rgba(142, 202, 230, 0.12);
+  --header-bg: rgba(7, 26, 36, 0.82);
+}
+.app-page--trip ::selection { background: var(--page-accent); color: #071a24; }
+.app-page--trip .button--ghost:hover { background: rgba(255, 255, 255, 0.06); }
 
 .app-page--insta {
   --paper: #09070d;
@@ -50,8 +84,8 @@
 }
 .app-page .button--primary:hover {
   background: var(--page-accent);
-  color: #fff;
-  box-shadow: 0 18px 38px rgba(11, 46, 74, 0.25);
+  color: var(--page-bg);
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.28);
 }
 .app-page--insta .button--primary {
   background: linear-gradient(135deg, #f04c98 0%, #a449e8 56%, #7357f6 100%);
@@ -60,6 +94,7 @@
 }
 .app-page--insta .button--primary:hover {
   background: linear-gradient(135deg, #ff5ba6 0%, #ae55f3 56%, #7f65ff 100%);
+  color: #fff;
   box-shadow: 0 22px 48px rgba(214, 41, 118, 0.4);
 }
 
@@ -751,4 +786,18 @@
     justify-self: stretch;
   }
   .app-cta { border-radius: 26px; }
+}
+
+/* Dark CTA contrast corrections */
+.app-page--trip .app-cta h2 em { color: #b95836; }
+.app-page--insta .app-cta p {
+  color: color-mix(in srgb, var(--page-ink) 62%, transparent);
+}
+.app-page--insta .app-cta__links a {
+  color: color-mix(in srgb, var(--page-ink) 64%, transparent);
+}
+.app-page--insta .app-cta__links a:hover { color: var(--page-ink); }
+.app-page--insta .app-cta .button--light {
+  background: var(--page-ink);
+  color: var(--page-bg);
 }

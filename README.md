@@ -127,8 +127,8 @@ görsel kullanır; harici görsel/font/CDN yoktur.
 Tema rengi için `<body>` sınıfını değiştir:
 
 ```html
-<body class="app-page app-page--trip">   <!-- açık tema -->
-<body class="app-page app-page--insta">  <!-- koyu tema -->
+<body class="app-page app-page--trip">   <!-- derin petrol mavisi -->
+<body class="app-page app-page--insta">  <!-- gece moru / neon pembe -->
 ```
 
 Yeni bir tema gerekiyorsa `assets/css/app.css` içindeki
@@ -149,23 +149,33 @@ Play Console, gizlilik politikası URL'sinin herkese açık ve erişilebilir
 olmasını ister. Sayfa sunucu tarafında statik HTML olarak yayınlandığı için
 JavaScript kapalıyken de okunabilir.
 
-### 5. Ana sayfaya kart ekle
+### 5. Ana sayfaya grid kartı ekle
 
-`index.html` içindeki `.app-list` bloğunda bir `article.app-showcase` kartı
+`index.html` içindeki `.app-grid` bloğunda bir `article.app-card` kartı
 kopyala ve şunları değiştir:
 
-- `app-showcase--trip` / `app-showcase--insta` sınıfı
-- ikon ve ekran görüntüsü yolları
-- uygulama adı, açıklama, özellik listesi
-- tanıtım, Google Play ve gizlilik linkleri
+- `data-category` (ör. `travel`, `media`) ve uygulama adı/arama metni
+- `style="--card-accent:..."` kart vurgu rengi
+- `app-card__overlay` linki (uygulama tanıtım sayfası)
+- ikon, başlık, kısa açıklama ve etiketler
+- gizlilik linki
+- `app-card__watermark` (iki harfli kısa işaret)
 
-Kartın görselinde kullanılan ekran görüntüsü `screen-hero.webp` dosyasıdır.
-Mağaza görselleri galeri için `assets/screens/` altında durur.
+Yeni bir kategori ekliyorsan `.filter-chips` içine
+`<button data-filter="kategori">` ekle. Arama kutusu kartların
+`data-name` ve görünen metni üzerinden otomatik çalışır.
+
+Kart sayısı `data-app-count` alanlarına otomatik yansır. “Yakında” kartı
+`data-placeholder` ile işaretlidir; filtre veya aramada gizlenir. Yeterli
+uygulama olduğunda bu kartı silebilirsin.
+Uygulama kartlarında ekran görüntüsü kullanılmaz; görsel detay uygulamanın
+kendi tanıtım sayfasında yer alır.
 
 ### 6. Sitemap ve footer
 
 - `sitemap.xml` dosyasına yeni uygulama ve gizlilik URL'lerini ekle.
-- İstersen ana sayfa ve uygulama sayfalarının footer linklerine ekle.
+- İstersen ana sayfadaki ticker metinlerini, footer linklerini ve uygulama
+  sayfalarının footer'larını güncelle.
 - `app-ads.txt` dosyasına **dokunma**. Aynı AdMob hesabındaki tüm uygulamalar
   kökteki tek dosyayı kullanır. Farklı bir AdMob hesabı eklenirse aynı kök
   dosyaya ikinci satır olarak publisher ID eklenir.
@@ -198,8 +208,12 @@ bölümünde **Enforce HTTPS** açık olmalıdır.
 
 - **Tipografi:** Fraunces (başlıklar, italik vurgular) + Manrope (metin).
   Fontlar `assets/fonts/` altında yerel olarak barındırılır.
-- **Palet:** sıcak kâğıt (`#f3eee4`), mürekkep (`#151310`), terracotta
-  (`#c95435`), Trip Guide için lacivert, InstaSave için gece moru/pembe.
+- **Palet:** gece siyahı (`#080808`), sıcak kırık beyaz (`#f4efe6`),
+  amber (`#e07a5f`), Trip Guide için derin petrol mavisi, InstaSave için
+  gece moru/pembe.
+- **Uygulama dizini:** 3 sütunlu grid, kategori filtreleri ve arama.
+  Masaüstünde 3, tablette 2, mobilde 1 sütuna düşer; 100+ uygulama için
+  sayfa yapısını değiştirmeden büyüyebilir.
 - **Hareket:** yalnızca CSS + küçük bir IntersectionObserver. `prefers-reduced-motion`
   desteklenir; analitik, çerez veya üçüncü taraf script yoktur.
 - **Erişilebilirlik:** skip link, klavye odakları, `aria` etiketleri, alternatif

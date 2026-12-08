@@ -205,12 +205,100 @@
       node.textContent = String(new Date().getFullYear());
     });
 
-    var count = document.querySelectorAll(".app-showcase").length;
-    if (count) {
+    var cards = document.querySelectorAll("[data-app-card]:not([data-placeholder])");
+    if (cards.length) {
       document.querySelectorAll("[data-app-count]").forEach(function (node) {
-        node.textContent = String(count);
+        node.textContent = String(cards.length);
       });
     }
+  }
+
+  /* ---------- Home app directory ---------- */
+  function initAppDirectory() {
+    var directory = document.querySelector("[data-app-directory]");
+    if (!directory) return;
+
+    var cards = Array.prototype.slice.call(directory.querySelectorAll("[data-app-card]"));
+    var chips = Array.prototype.slice.call(directory.querySelectorAll("[data-filter]"));
+    var search = directory.querySelector("[data-app-search]");
+    var empty = directory.querySelector("[data-app-empty]");
+    var countNodes = directory.querySelectorAll("[data-filter-count]");
+    if (!cards.length || !chips.length) return;
+
+    var activeFilter = "all";
+    var query = "";
+
+    var normalize = function (value) {
+      return value
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/ı/g, "i")
+        .replace(/ş/g, "s")
+        .replace(/ğ/g, "g")
+        .replace(/ç/g, "c")
+        .replace(/ö/g, "o")
+        .replace(/ü/g, "u");
+    };
+
+    var apply = function () {
+      var shown = 0;
+
+      cards.forEach(function (card) {
+        var isPlaceholder = card.hasAttribute("data-placeholder");
+        var category = card.getAttribute("data-category") || "";
+        var haystack = normalize(
+          (card.getAttribute("data-name") || "") + " " + card.textContent
+        );
+        var matchesFilter = activeFilter === "all" || category === activeFilter;
+        var matchesSearch = !query || haystack.indexOf(query) !== -1;
+        var visible = isPlaceholder
+          ? activeFilter === "all" && !query
+          : matchesFilter && matchesSearch;
+
+        card.hidden = !visible;
+        if (visible && !isPlaceholder) shown += 1;
+      });
+
+      countNodes.forEach(function (node) {
+        node.textContent = String(shown);
+      });
+
+      if (empty) empty.hidden = shown !== 0;
+
+      chips.forEach(function (chip) {
+        var active = chip.getAttribute("data-filter") === activeFilter;
+        chip.classList.toggle("is-active", active);
+        chip.setAttribute("aria-pressed", String(active));
+      });
+    };
+
+    chips.forEach(function (chip) {
+      chip.addEventListener("click", function () {
+        activeFilter = chip.getAttribute("data-filter") || "all";
+        apply();
+      });
+    });
+
+    if (search) {
+      search.addEventListener("input", function () {
+        query = normalize(search.value.trim());
+        apply();
+      });
+    }
+
+    var reset = directory.querySelector("[data-filter-reset]");
+    if (reset) {
+      reset.addEventListener("click", function () {
+        activeFilter = "all";
+        query = "";
+        if (search) search.value = "";
+        apply();
+        if (search) search.focus();
+      });
+    }
+
+    apply();
   }
 
   function init() {
@@ -220,6 +308,7 @@
     initGalleries();
     initDocToc();
     initYear();
+    initAppDirectory();
   }
 
   if (document.readyState === "loading") {

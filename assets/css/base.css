@@ -108,6 +108,7 @@
 *::after { box-sizing: border-box; }
 
 html {
+  background: #0b0b0c;
   scroll-behavior: smooth;
   scroll-padding-top: 110px;
   -webkit-text-size-adjust: 100%;
@@ -389,7 +390,7 @@ p { text-wrap: pretty; }
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 .nav__menu a:not(.button):hover {
-  background: rgba(255, 255, 255, 0.45);
+  background: color-mix(in srgb, var(--ink) 10%, transparent);
   color: var(--ink);
 }
 .nav__menu .button { margin-left: 8px; }
@@ -566,4 +567,11 @@ p { text-wrap: pretty; }
   :root { --gutter: 16px; }
   .brand__sub { display: none; }
   .site-footer__inner { align-items: flex-start; flex-direction: column; }
+}
+
+/* Dark surfaces: keep the grain subtle and luminous */
+body.app-page::after,
+body.doc-page::after {
+  opacity: 0.03;
+  mix-blend-mode: soft-light;
 }

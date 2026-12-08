@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Onur Ciner — Bağımsız uygulama geliştirici</title>
 <meta name="description" content="Onur Ciner tarafından geliştirilen Trip Guide ve InstaSave. Sade, hızlı ve gizliliğe saygılı Android uygulamaları.">
-<meta name="theme-color" content="#f3eee4">
+<meta name="theme-color" content="#080808">
 <meta name="author" content="Onur Ciner">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://onurciner.com/">
@@ -129,83 +129,95 @@
       <div class="section-head">
         <div class="section-head__index"><b>01</b> Uygulamalar</div>
         <h2 data-reveal>Cebinizdeki <em>iyi fikirler.</em></h2>
-        <p class="section-head__side" data-reveal style="--delay:1">Her biri tek bir işi en iyi şekilde yapmak için tasarlandı. Hesap istemeyen, veriyi cihazda tutan ve gelir modelini açıkça söyleyen uygulamalar.</p>
+        <p class="section-head__side" data-reveal style="--delay:1">Şu an <strong data-app-count>2</strong> uygulama yayında. Yenileri yolda; her biri tek bir işi sade, hızlı ve gizliliğe saygılı şekilde yapmak için tasarlanıyor.</p>
       </div>
 
-      <div class="app-list">
-        <!-- Yeni uygulama: aşağıdaki kartlardan birini kopyala, sınıfı ve içeriği güncelle. -->
-        <article class="app-showcase app-showcase--trip" data-reveal>
-          <div class="app-showcase__content">
-            <div class="app-showcase__top">
-              <img class="app-showcase__icon" src="tripmate/assets/icon.webp" alt="Trip Guide uygulama ikonu" width="72" height="72">
-              <div class="app-showcase__meta">
-                <strong>Trip Guide</strong>
-                <span>Seyahat planlayıcı · Google Play</span>
-              </div>
-            </div>
-            <h3 class="app-showcase__title">Trip <em>Guide.</em></h3>
-            <p class="app-showcase__lead">200+ şehir, gün gün rota, yerel lezzetler ve ortak bütçe. Planın cihazında kalır; çevrimdışı da yanındadır.</p>
-            <ul class="app-showcase__list">
-              <li>200+ şehir için hazır gezi rehberi</li>
-              <li>Gün gün rota ve tahmini bütçe</li>
-              <li>Grup harcamaları tek ekranda</li>
-            </ul>
-            <div class="app-showcase__actions">
-              <a class="button button--light" href="tripmate/">
-                Uygulamayı keşfet
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </a>
-              <a class="text-link" href="https://play.google.com/store/apps/details?id=com.roiteam.tripmate" target="_blank" rel="noopener">Google Play ↗</a>
-              <a class="text-link" href="tripmate/privacy/">Gizlilik</a>
-            </div>
+      <div class="app-directory" data-app-directory>
+        <div class="app-toolbar">
+          <div class="filter-chips" role="group" aria-label="Uygulama kategorileri">
+            <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">Tümü <span data-filter-count>2</span></button>
+            <button class="filter-chip" type="button" data-filter="travel" aria-pressed="false">Seyahat</button>
+            <button class="filter-chip" type="button" data-filter="media" aria-pressed="false">Medya</button>
           </div>
-          <div class="app-showcase__visual" aria-hidden="true">
-            <div class="app-showcase__stage">
-              <div class="app-showcase__screen">
-                <img src="tripmate/assets/screen-hero.webp" alt="" width="540" height="866" loading="lazy">
-              </div>
-              <img class="app-showcase__badge" src="tripmate/assets/icon.webp" alt="" width="84" height="84" loading="lazy">
-            </div>
-            <span class="app-showcase__note">Çevrimdışı</span>
-          </div>
-        </article>
+          <label class="app-search">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <input type="search" placeholder="Uygulama ara" aria-label="Uygulama ara" data-app-search>
+          </label>
+        </div>
 
-        <!-- InstaSave kartı -->
-        <article class="app-showcase app-showcase--insta" data-reveal>
-          <div class="app-showcase__content">
-            <div class="app-showcase__top">
-              <img class="app-showcase__icon" src="instasave/assets/icon.webp" alt="InstaSave uygulama ikonu" width="72" height="72">
-              <div class="app-showcase__meta">
-                <strong>InstaSave</strong>
-                <span>Reels &amp; video indirici · Google Play</span>
+        <div class="app-grid" data-app-grid>
+          <!-- Yeni uygulama: aşağıdaki iki uygulama kartından birini kopyala, içeriği ve linkleri güncelle. -->
+          <article class="app-card" data-app-card data-category="travel" data-name="Trip Guide" style="--card-accent:#8ecae6">
+            <a class="app-card__overlay" href="tripmate/" aria-label="Trip Guide uygulamasını keşfet"></a>
+            <span class="app-card__watermark" aria-hidden="true">TG</span>
+            <div class="app-card__top">
+              <img class="app-card__icon" src="tripmate/assets/icon.webp" alt="Trip Guide uygulama ikonu" width="64" height="64">
+              <span class="app-card__badge">Google Play</span>
+            </div>
+            <div class="app-card__body">
+              <p class="app-card__category">Seyahat planlayıcı</p>
+              <h3 class="app-card__title">Trip Guide</h3>
+              <p class="app-card__desc">200+ şehir, gün gün rota, yerel lezzetler ve ortak bütçe. Planın cihazında, çevrimdışı da yanında.</p>
+              <div class="app-card__tags">
+                <span>200+ şehir</span>
+                <span>Offline</span>
+                <span>Bütçe</span>
               </div>
             </div>
-            <h3 class="app-showcase__title">Insta<em>Save.</em></h3>
-            <p class="app-showcase__lead">Herkese açık Instagram Reels, video ve fotoğraflarını tek dokunuşla galerine indir. Giriş yok, izin yok, reklam yok.</p>
-            <ul class="app-showcase__list">
-              <li>Panodan otomatik bağlantı algılama</li>
-              <li>Reels, video, fotoğraf ve carousel desteği</li>
-              <li>Doğrudan galeriye, ek izin istemeden</li>
-            </ul>
-            <div class="app-showcase__actions">
-              <a class="button button--light" href="instasave/">
-                Uygulamayı keşfet
+            <div class="app-card__footer">
+              <span class="app-card__link">Keşfet
                 <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </a>
-              <a class="text-link" href="https://play.google.com/store/apps/details?id=com.roiteam.instadownload" target="_blank" rel="noopener">Google Play ↗</a>
-              <a class="text-link" href="instasave/privacy/">Gizlilik</a>
+              </span>
+              <a class="app-card__privacy" href="tripmate/privacy/">Gizlilik</a>
             </div>
-          </div>
-          <div class="app-showcase__visual" aria-hidden="true">
-            <div class="app-showcase__stage">
-              <div class="app-showcase__screen">
-                <img src="instasave/assets/screen-hero.webp" alt="" width="540" height="960" loading="lazy">
+          </article>
+
+          <article class="app-card" data-app-card data-category="media" data-name="InstaSave" style="--card-accent:#e75ca3">
+            <a class="app-card__overlay" href="instasave/" aria-label="InstaSave uygulamasını keşfet"></a>
+            <span class="app-card__watermark" aria-hidden="true">IS</span>
+            <div class="app-card__top">
+              <img class="app-card__icon" src="instasave/assets/icon.webp" alt="InstaSave uygulama ikonu" width="64" height="64">
+              <span class="app-card__badge">Google Play</span>
+            </div>
+            <div class="app-card__body">
+              <p class="app-card__category">Reels &amp; video indirici</p>
+              <h3 class="app-card__title">InstaSave</h3>
+              <p class="app-card__desc">Herkese açık Instagram Reels, video ve fotoğraflarını tek dokunuşla galerine indir. Giriş yok, izin yok.</p>
+              <div class="app-card__tags">
+                <span>Giriş yok</span>
+                <span>İzin yok</span>
+                <span>Reklamsız</span>
               </div>
-              <img class="app-showcase__badge" src="instasave/assets/icon.webp" alt="" width="84" height="84" loading="lazy">
             </div>
-            <span class="app-showcase__note">Giriş yok</span>
-          </div>
-        </article>
+            <div class="app-card__footer">
+              <span class="app-card__link">Keşfet
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <a class="app-card__privacy" href="instasave/privacy/">Gizlilik</a>
+            </div>
+          </article>
+
+          <article class="app-card app-card--soon" data-app-card data-placeholder="true" data-category="soon" data-name="Yakında">
+            <span class="app-card__watermark" aria-hidden="true">+</span>
+            <div class="app-card__top">
+              <span class="app-card__soon-icon" aria-hidden="true">+</span>
+              <span class="app-card__badge">Yakında</span>
+            </div>
+            <div class="app-card__body">
+              <p class="app-card__category">Sıradaki fikir</p>
+              <h3 class="app-card__title">Yeni bir şey.</h3>
+              <p class="app-card__desc">Bir sonraki uygulama tasarım masasında. Yakında burada olacak.</p>
+            </div>
+            <div class="app-card__footer">
+              <a class="app-card__link" href="mailto:onur.ciner@hotmail.com">Merhaba de
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <span class="app-card__privacy">2026</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="app-empty" data-app-empty hidden>Aradığın kriterde uygulama bulunamadı. <button class="app-empty__reset" type="button" data-filter-reset>Filtreleri temizle</button></p>
       </div>
     </div>
   </section>
