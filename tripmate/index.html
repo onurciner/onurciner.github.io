@@ -1,161 +1,305 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trip Guide — Seyahat Planlayıcı</title>
-<meta name="description" content="Trip Guide: 200+ şehir, kişisel rota, yerel lezzetler ve bütçe takibi. Seyahat planlarınız cihazınızda, çevrimdışı da yanınızda.">
-<meta name="theme-color" content="#0B2E4A">
-<style>
-  :root {
-    --ink:#15212B; --muted:#60707E; --cream:#F7F3EC; --paper:#FBF8F3;
-    --teal:#1B5E8C; --teal-deep:#0B2E4A; --coral:#D97757; --gold:#C6952B;
-    --line:#E5DED1;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin:0; background:var(--cream); color:var(--ink);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    line-height:1.6; -webkit-font-smoothing:antialiased;
-  }
-  a { color:var(--teal); }
-  .wrap { max-width:900px; margin:0 auto; padding:0 22px; }
-  header {
-    background:
-      radial-gradient(700px 340px at 110% -10%, rgba(217,119,87,.18), transparent 60%),
-      radial-gradient(620px 320px at -10% 0%, rgba(27,94,140,.16), transparent 60%),
-      linear-gradient(180deg,#FBF8F3,#F7F3EC);
-    border-bottom:1px solid var(--line);
-    overflow:hidden;
-  }
-  .bar { display:flex; align-items:center; gap:14px; padding:26px 0 0; }
-  .mark {
-    width:42px; height:42px; border-radius:13px; flex:none;
-    background:linear-gradient(145deg,var(--teal),var(--teal-deep));
-    color:#fff; font-weight:800; font-size:15px; letter-spacing:.5px;
-    display:flex; align-items:center; justify-content:center;
-    box-shadow:0 8px 20px rgba(11,46,74,.22);
-  }
-  .brand { font-size:13px; font-weight:800; letter-spacing:2.6px; color:var(--teal); }
-  .brand small { display:block; font-size:10px; letter-spacing:2px; color:var(--muted); font-weight:700; margin-top:2px; }
-  .home {
-    margin-left:auto; font-size:12px; font-weight:700; color:var(--teal);
-    text-decoration:none; padding:6px 10px; border-radius:9px;
-    background:#fff; border:1px solid var(--line);
-  }
-  .hero { padding:56px 0 64px; position:relative; }
-  .pill {
-    display:inline-flex; align-items:center; gap:7px;
-    font-size:11px; font-weight:800; letter-spacing:1.6px; text-transform:uppercase;
-    color:var(--teal); background:#E3EEF8; border-radius:999px; padding:7px 13px;
-  }
-  .pill::before { content:""; width:7px; height:7px; border-radius:50%; background:var(--coral); }
-  h1 {
-    font-size:clamp(40px,7vw,68px); line-height:1.02; letter-spacing:-.03em;
-    margin:18px 0 16px; max-width:680px;
-  }
-  h1 span { color:var(--coral); }
-  .lead { color:var(--muted); font-size:clamp(16px,2.2vw,19px); max-width:610px; margin:0 0 28px; }
-  .actions { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
-  .btn {
-    display:inline-flex; align-items:center; gap:10px; text-decoration:none;
-    font-size:14px; font-weight:700; padding:13px 20px; border-radius:13px;
-    transition:transform .15s ease, box-shadow .15s ease;
-  }
-  .btn:hover { transform:translateY(-1px); }
-  .btn-primary {
-    background:linear-gradient(145deg,var(--teal),var(--teal-deep)); color:#fff;
-    box-shadow:0 10px 24px rgba(11,46,74,.22);
-  }
-  .btn-ghost { background:rgba(255,255,255,.72); color:var(--teal-deep); border:1px solid var(--line); }
-  .btn svg { flex:none; }
-  .route {
-    position:absolute; right:-40px; top:70px; width:340px; max-width:38%;
-    opacity:.9; pointer-events:none;
-  }
-  main { padding:44px 0 20px; }
-  .facts { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:0 0 34px; }
-  .fact {
-    background:var(--paper); border:1px solid var(--line); border-radius:18px;
-    padding:20px 20px 18px;
-  }
-  .fact .num { font-size:24px; font-weight:800; letter-spacing:-.02em; color:var(--teal-deep); display:block; margin-bottom:4px; }
-  .fact b { display:block; font-size:13px; margin-bottom:3px; }
-  .fact span { font-size:12.5px; color:var(--muted); }
-  .card {
-    background:var(--paper); border:1px solid var(--line); border-radius:20px;
-    padding:24px 26px; margin:0 0 18px;
-  }
-  .card h2 { font-size:17px; letter-spacing:-.01em; margin:0 0 8px; }
-  .card p { margin:0; font-size:14.5px; color:var(--muted); }
-  footer {
-    margin-top:40px; padding:24px 0 40px; border-top:1px solid var(--line);
-    color:var(--muted); font-size:12.5px; display:flex; justify-content:space-between;
-    gap:14px; flex-wrap:wrap;
-  }
-  footer a { color:var(--teal); text-decoration:none; }
-  @media (max-width:700px) {
-    .route { display:none; }
-    .hero { padding:44px 0 48px; }
-    .facts { grid-template-columns:1fr; }
-    .card { padding:20px; }
-  }
-</style>
+<title>Trip Guide — Seyahat Planlayıcı | Onur Ciner</title>
+<meta name="description" content="Trip Guide: 200+ şehir, gün gün hazır rotalar, yerel lezzetler ve ortak bütçe takibi. Planların cihazında, çevrimdışı da yanında.">
+<meta name="theme-color" content="#f7f3ec">
+<meta name="author" content="Onur Ciner">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://onurciner.com/tripmate/">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Onur Ciner">
+<meta property="og:title" content="Trip Guide — Seyahat Planlayıcı">
+<meta property="og:description" content="200+ şehir, gün gün rota, yerel lezzetler ve ortak bütçe. Planın cihazında, çevrimdışı da yanında.">
+<meta property="og:url" content="https://onurciner.com/tripmate/">
+<meta property="og:image" content="https://onurciner.com/tripmate/assets/og-trip.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Trip Guide — seyahat planlayıcı">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Trip Guide — Seyahat Planlayıcı">
+<meta name="twitter:description" content="200+ şehir, gün gün rota, yerel lezzetler ve ortak bütçe.">
+<meta name="twitter:image" content="https://onurciner.com/tripmate/assets/og-trip.png">
+<meta name="twitter:image:alt" content="Trip Guide — seyahat planlayıcı">
+
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/app.css">
+<script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
 </head>
-<body>
-<header>
-  <div class="wrap">
-    <div class="bar">
-      <div class="mark">TG</div>
-      <div class="brand">TRIP GUIDE<small>SEYAHAT PLANLAYICI</small></div>
-      <a class="home" href="../">← Tüm uygulamalar</a>
-    </div>
-    <div class="hero">
-      <span class="pill">Google Play'de yayında</span>
-      <h1>Her yolculuk, <span>iyi bir planla</span> başlar.</h1>
-      <p class="lead">200+ şehir, sana özel rotalar, yerel lezzetler ve ortak bütçe takibi. Planların cihazında kalır, internet olmadan da yanında.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.roiteam.tripmate" rel="noopener">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M4 3.5v17c0 .6.7 1 1.2.7l14-8.5c.5-.3.5-1 0-1.3l-14-8.5c-.5-.3-1.2 0-1.2.6Z" fill="currentColor"/>
-          </svg>
-          Google Play'den indir
-        </a>
-        <a class="btn btn-ghost" href="privacy/">Gizlilik Politikası</a>
-      </div>
-      <svg class="route" viewBox="0 0 340 300" fill="none" aria-hidden="true">
-        <path d="M28 262C70 206 42 168 96 146c48-20 60 6 102-24 40-29 28-66 88-82" stroke="#1B5E8C" stroke-opacity=".22" stroke-width="3" stroke-dasharray="7 9" stroke-linecap="round"/>
-        <circle cx="28" cy="262" r="8" fill="#D97757"/>
-        <circle cx="96" cy="146" r="6" fill="#1B5E8C"/>
-        <circle cx="198" cy="122" r="6" fill="#1B5E8C"/>
-        <circle cx="286" cy="40" r="9" fill="#C6952B"/>
-        <circle cx="286" cy="40" r="17" stroke="#C6952B" stroke-opacity=".3" stroke-width="2"/>
-      </svg>
-    </div>
+<body class="app-page app-page--trip">
+<a class="skip-link" href="#main">İçeriğe geç</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../" aria-label="Onur Ciner ana sayfa">
+      <span class="brand__mark" aria-hidden="true">OC</span>
+      <span class="brand__text">
+        <span class="brand__name">Onur Ciner</span>
+        <span class="brand__sub">Independent apps</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menüyü aç">
+      <span class="nav-toggle__lines" aria-hidden="true"><span></span><span></span></span>
+    </button>
+
+    <nav class="nav__menu" id="site-menu" aria-label="Ana menü">
+      <a href="../#apps">Uygulamalar</a>
+      <a href="../#approach">Yaklaşım</a>
+      <a href="../#contact">İletişim</a>
+      <a class="button button--dark button--sm" href="mailto:onur.ciner@hotmail.com">Merhaba de</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <div class="facts">
-    <div class="fact"><span class="num">200+</span><b>Şehir rehberi</b><span>Görülecek yerler, yeme-içme ve pratik bilgiler.</span></div>
-    <div class="fact"><span class="num">Offline</span><b>Planın yanında</b><span>Kaydettiğin rota cihazında, internet gerekmez.</span></div>
-    <div class="fact"><span class="num">₺</span><b>Bütçe kontrolü</b><span>Grup harcamalarını tek yerden takip et.</span></div>
-  </div>
+<main id="main">
+  <section class="app-hero">
+    <div class="wrap">
+      <a class="app-hero__back" href="../#apps">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Tüm uygulamalar
+      </a>
 
-  <section class="card">
-    <h2>Bu site ne için var?</h2>
-    <p>Trip Guide'ın resmî geliştirici sayfasıdır. Uygulama ve reklam ortaklıklarıyla ilgili bilgiler burada yayınlanır; <a href="../app-ads.txt">app-ads.txt</a> dosyası da bu alan adının kökünde barındırılır.</p>
+      <div class="app-hero__grid">
+        <div class="app-hero__content">
+          <div class="app-hero__identity" data-reveal>
+            <img class="app-hero__icon" src="assets/icon.webp" alt="Trip Guide uygulama ikonu" width="84" height="84">
+            <div class="app-hero__name">
+              <p class="eyebrow"><span class="eyebrow__dot"></span> Google Play'de yayında</p>
+              <p class="eyebrow" style="letter-spacing:.11em">Seyahat planlayıcı · com.roiteam.tripmate</p>
+            </div>
+          </div>
+
+          <h1 data-reveal style="--delay:1">Trip Guide</h1>
+          <p class="app-hero__tagline" data-reveal style="--delay:2">Her yolculuk, iyi bir planla başlar.</p>
+          <p class="app-hero__lead" data-reveal style="--delay:3">200+ şehir, gün gün hazır rotalar, yerel lezzetler ve ortak bütçe takibi. Tüm planların cihazında kalır; internet olmadan da yanındadır.</p>
+
+          <div class="app-hero__actions" data-reveal style="--delay:4">
+            <a class="button button--primary" href="https://play.google.com/store/apps/details?id=com.roiteam.tripmate" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3.5v17c0 .6.7 1 1.2.7l14-8.5c.5-.3.5-1 0-1.3l-14-8.5c-.5-.3-1.2 0-1.2.6Z"/></svg>
+              Google Play'den indir
+            </a>
+            <a class="button button--ghost" href="privacy/">Gizlilik politikası</a>
+          </div>
+
+          <div class="app-hero__facts" data-reveal style="--delay:5">
+            <span class="chip">200+ şehir</span>
+            <span class="chip">Çevrimdışı planlar</span>
+            <span class="chip">Hesap gerekmez</span>
+          </div>
+        </div>
+
+        <div class="app-hero__visual" aria-hidden="true">
+          <span class="app-hero__halo"></span>
+          <span class="app-hero__frame"></span>
+          <div class="app-hero__screen">
+            <img src="assets/screen-hero.webp" alt="" width="540" height="866" fetchpriority="high">
+          </div>
+          <span class="app-hero__sticker">Çevrimdışı</span>
+        </div>
+      </div>
+
+      <div class="stat-strip">
+        <div class="stat"><b>200+</b><span>şehir için hazır rehber</span></div>
+        <div class="stat"><b>0</b><span>hesap ve giriş zorunluluğu</span></div>
+        <div class="stat"><b>Offline</b><span>yanında çalışan planlar</span></div>
+      </div>
+    </div>
   </section>
 
-  <section class="card">
-    <h2>İletişim</h2>
-    <p>Soru, geri bildirim ve destek için <a href="mailto:onur.ciner@hotmail.com">onur.ciner@hotmail.com</a> adresine yazabilirsin.</p>
+  <section class="app-section">
+    <div class="wrap">
+      <div class="app-section__head">
+        <div class="app-section__kicker"><b>01</b> Öne çıkanlar</div>
+        <div>
+          <h2 data-reveal>Yolculuğun her adımı <em>tek yerde.</em></h2>
+          <p class="app-section__intro" data-reveal style="--delay:1">Keşfetmek, planlamak, harcamak ve hatırlamak. Trip Guide, seyahatin dağınık parçalarını tek ve sakin bir ekranda toplar.</p>
+        </div>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card" data-reveal>
+          <span class="feature-card__num">01</span>
+          <h3>200+ şehir rehberi</h3>
+          <p>Görülecek yerler, ulaşım, para birimi ve pratik notlar; hepsi tek dokunuşta.</p>
+        </article>
+        <article class="feature-card" data-reveal style="--delay:1">
+          <span class="feature-card__num">02</span>
+          <h3>Gün gün hazır rota</h3>
+          <p>Dengeli bir gezi planı ve tahmini masraflarla günlerini önceden gör.</p>
+        </article>
+        <article class="feature-card" data-reveal style="--delay:2">
+          <span class="feature-card__num">03</span>
+          <h3>Yerel lezzetler</h3>
+          <p>Şehirde ne yemen gerektiğini, nerede yiyebileceğini ve fotoğraf ipuçlarını keşfet.</p>
+        </article>
+        <article class="feature-card" data-reveal>
+          <span class="feature-card__num">04</span>
+          <h3>Ortak bütçe</h3>
+          <p>Grup harcamalarını, konaklamayı ve tahmini giderleri tek yerden takip et.</p>
+        </article>
+        <article class="feature-card" data-reveal style="--delay:1">
+          <span class="feature-card__num">05</span>
+          <h3>Çevrimdışı planlar</h3>
+          <p>Kaydettiğin rota ve rehber içerikleri cihazında; internet olmadan da erişebilirsin.</p>
+        </article>
+        <article class="feature-card" data-reveal style="--delay:2">
+          <span class="feature-card__num">06</span>
+          <h3>Gizlilik odaklı</h3>
+          <p>Hesap yok, sunucuda profil yok. Planların ve harcamaların telefonunda kalır.</p>
+        </article>
+      </div>
+    </div>
   </section>
 
-  <footer>
-    <span>© 2026 Trip Guide · com.roiteam.tripmate</span>
-    <span><a href="privacy/">Gizlilik Politikası</a> · <a href="../">Roiteam</a></span>
-  </footer>
+  <section class="app-section" data-gallery>
+    <div class="wrap">
+      <div class="gallery-head">
+        <div class="app-section__head">
+          <div class="app-section__kicker"><b>02</b> Ekranlar</div>
+          <div>
+            <h2 data-reveal>Uygulamadan <em>bir bakış.</em></h2>
+            <p class="app-section__intro" data-reveal style="--delay:1">Keşif ekranından bütçeye, Trip Guide'ın günlük akışı.</p>
+          </div>
+        </div>
+        <div class="gallery-nav">
+          <button class="gallery-btn" type="button" data-gallery-prev aria-label="Önceki ekran">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="gallery-btn" type="button" data-gallery-next aria-label="Sonraki ekran">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="gallery-track" tabindex="0" aria-label="Uygulama ekran görüntüleri">
+        <figure class="gallery-item">
+          <div class="gallery-item__frame"><img src="assets/screens/shot-01.webp" alt="Trip Guide keşfet ekranı: şehir arama ve popüler şehirler" width="540" height="960" loading="lazy"></div>
+          <figcaption class="gallery-item__caption"><span>Keşfet</span><span>01 / 04</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-item__frame"><img src="assets/screens/shot-02.webp" alt="Trip Guide gün gün rota ve bütçe ekranı" width="540" height="960" loading="lazy"></div>
+          <figcaption class="gallery-item__caption"><span>Gün gün rota</span><span>02 / 04</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-item__frame"><img src="assets/screens/shot-03.webp" alt="Trip Guide yerel lezzetler ekranı" width="540" height="960" loading="lazy"></div>
+          <figcaption class="gallery-item__caption"><span>Yerel lezzetler</span><span>03 / 04</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-item__frame"><img src="assets/screens/shot-04.webp" alt="Trip Guide kayıtlı planlar ekranı" width="540" height="960" loading="lazy"></div>
+          <figcaption class="gallery-item__caption"><span>Planlar</span><span>04 / 04</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="app-section">
+    <div class="wrap">
+      <div class="privacy-band" data-reveal>
+        <div class="privacy-band__seal" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="4.5" y="10" width="15" height="10.5" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="15.2" r="1.3" fill="currentColor"/></svg>
+        </div>
+        <div>
+          <h2>Planların cihazında kalır.</h2>
+          <p>Hesap açman gerekmez. Seyahat planların, bütçen ve harcamaların yalnızca telefonunda saklanır; geliştirici tarafından görüntülenmez.</p>
+        </div>
+        <a class="button button--ghost button--sm" href="privacy/">Gizlilik politikası</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="app-section">
+    <div class="wrap">
+      <div class="app-section__head">
+        <div class="app-section__kicker"><b>03</b> Sık sorulanlar</div>
+        <div>
+          <h2 data-reveal>Kısa <em>cevaplar.</em></h2>
+          <p class="app-section__intro" data-reveal style="--delay:1">Aklına takılan bir şey varsa e-posta da her zaman açık.</p>
+        </div>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>Hesap açmam gerekiyor mu?</summary>
+          <p>Hayır. Trip Guide'ı hesap oluşturmadan kullanabilirsin. Ad, e-posta veya telefon numarası istenmez.</p>
+        </details>
+        <details>
+          <summary>Planlarım nerede saklanıyor?</summary>
+          <p>Planlar, rota tercihleri ve harcama kayıtları cihazının yerel depolama alanında tutulur. Uygulamayı kaldırırsan veya verilerini temizlersen bu bilgiler silinir.</p>
+        </details>
+        <details>
+          <summary>İnternet olmadan çalışıyor mu?</summary>
+          <p>Kaydettiğin planlar ve rehber içerikleri cihazında kalır. Harita ekranı ve reklamlar için internet gerekebilir; uygulamanın gizlilik politikasında hangi hizmetlerin kullanıldığı açıklanır.</p>
+        </details>
+        <details>
+          <summary>Uygulama reklam içeriyor mu?</summary>
+          <p>Evet. Trip Guide, Google AdMob üzerinden reklam gösterir. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de kişiselleştirilmiş reklamlar için iznin istenir; izin vermezsen kişiselleştirilmemiş reklamlar gösterilir.</p>
+        </details>
+      </div>
+
+      <div class="app-cta" data-reveal>
+        <h2>Bir sonraki durağın <em>hazır.</em></h2>
+        <p>Trip Guide'ı Google Play'den indir, planlamaya bugün başla.</p>
+        <a class="button button--light" href="https://play.google.com/store/apps/details?id=com.roiteam.tripmate" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3.5v17c0 .6.7 1 1.2.7l14-8.5c.5-.3.5-1 0-1.3l-14-8.5c-.5-.3-1.2 0-1.2.6Z"/></svg>
+          Google Play'de aç
+        </a>
+        <div class="app-cta__links">
+          <a href="privacy/">Gizlilik politikası</a>
+          <a href="mailto:onur.ciner@hotmail.com">Destek</a>
+          <a href="../#apps">Diğer uygulama: InstaSave</a>
+        </div>
+      </div>
+
+      <p class="legal-note">Trip Guide bağımsız bir uygulamadır. Google Play ve Google Play logosu Google LLC'nin ticari markalarıdır. Uygulama içindeki bazı harita ve fotoğraf içerikleri üçüncü taraf hizmetlerden gelir; ayrıntılar gizlilik politikasında yer alır.</p>
+    </div>
+  </section>
 </main>
+
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div class="site-footer__brand">
+      <span class="brand__mark" aria-hidden="true">OC</span>
+      <span>Onur Ciner</span>
+    </div>
+    <nav class="site-footer__links" aria-label="Alt menü">
+      <a href="../#apps">Tüm uygulamalar</a>
+      <a href="privacy/">Gizlilik</a>
+      <a href="https://play.google.com/store/apps/details?id=com.roiteam.tripmate" target="_blank" rel="noopener">Google Play</a>
+      <a href="mailto:onur.ciner@hotmail.com">İletişim</a>
+    </nav>
+    <p class="site-footer__fine">© <span data-year>2026</span> Onur Ciner · Trip Guide · com.roiteam.tripmate</p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Trip Guide",
+  "applicationCategory": "TravelApplication",
+  "operatingSystem": "Android",
+  "url": "https://onurciner.com/tripmate/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.roiteam.tripmate",
+  "author": {
+    "@type": "Person",
+    "name": "Onur Ciner",
+    "url": "https://onurciner.com/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "TRY"
+  },
+  "description": "200+ şehir, gün gün hazır rotalar, yerel lezzetler ve ortak bütçe takibi. Planlar cihazda, çevrimdışı da yanında."
+}
+</script>
+<script src="../assets/js/site.js" defer></script>
 </body>
 </html>

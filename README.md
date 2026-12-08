@@ -1,68 +1,229 @@
-# onurciner.github.io
+# onurciner.com — Onur Ciner
 
-Roiteam uygulamalarının geliştirici sitesi. GitHub Pages üzerinde
-`https://onurciner.github.io` adresinde yayınlanır.
+Bağımsız Android uygulamaları için kişisel geliştirici sitesi.
+GitHub Pages üzerinde yayınlanır; özel alan adı **onurciner.com**'dur.
+`https://onurciner.github.io/` adresi bu alan adına yönlenir.
+
+## Yayındaki sayfalar
+
+| Sayfa | Adres |
+| --- | --- |
+| Ana sayfa | `https://onurciner.com/` |
+| Trip Guide | `https://onurciner.com/tripmate/` |
+| Trip Guide gizlilik | `https://onurciner.com/tripmate/privacy/` |
+| InstaSave | `https://onurciner.com/instasave/` |
+| InstaSave gizlilik | `https://onurciner.com/instasave/privacy/` |
+| app-ads.txt | `https://onurciner.com/app-ads.txt` |
+
+Eski bağlantılar korunur:
+
+- `/privacy/` → `/tripmate/privacy/`
+- `/instasave/privacy-policy/` → `/instasave/privacy/`
 
 ## Yapı
 
 ```text
 .
-├── app-ads.txt              # alan adının kökünde, tüm uygulamalar için ortak
-├── index.html               # uygulama listesi / geliştirici ana sayfası
-├── privacy/index.html       # eski /privacy/ adresini /tripmate/privacy/ adresine yönlendirir
-└── tripmate/
-    ├── index.html           # Trip Guide tanıtım sayfası
-    └── privacy/index.html   # Trip Guide gizlilik politikası (TR/EN)
+├── index.html                    # Onur Ciner ana sayfası (uygulama kartları burada)
+├── 404.html                      # Özel hata sayfası
+├── CNAME                         # onurciner.com
+├── app-ads.txt                   # Tüm uygulamalar için ortak, kökte kalır
+├── robots.txt
+├── sitemap.xml
+│
+├── assets/
+│   ├── css/
+│   │   ├── base.css              # Fontlar, renkler, navigasyon, butonlar, footer
+│   │   ├── home.css              # Ana sayfa: hero, uygulama kartları, iletişim
+│   │   ├── app.css               # Uygulama tanıtım sayfaları
+│   │   └── privacy.css           # Gizlilik dokümanları
+│   ├── js/site.js                # Menü, scroll animasyonları, galeri, TOC
+│   ├── fonts/                    # Yerel Fraunces + Manrope dosyaları
+│   └── img/                      # Favicon, apple-touch-icon, OG görseli
+│
+├── tripmate/                     # Trip Guide modülü
+│   ├── index.html
+│   ├── privacy/index.html        # TR + EN
+│   └── assets/
+│       ├── icon.webp / icon.png
+│       ├── screen-hero.webp
+│       ├── og-trip.png
+│       └── screens/shot-01..04.webp
+│
+├── instasave/                    # InstaSave modülü
+│   ├── index.html
+│   ├── privacy/index.html        # TR + EN
+│   ├── privacy-policy/index.html # Eski URL → /instasave/privacy/
+│   └── assets/
+│       ├── icon.webp / icon.png
+│       ├── screen-hero.webp
+│       ├── og-insta.png
+│       └── screens/shot-01..04.webp
+│
+└── privacy/index.html            # Eski /privacy/ yönlendirmesi
 ```
 
-## app-ads.txt her uygulama için değişir mi?
+Her uygulama kendi klasöründe yaşar: tanıtım sayfası, gizlilik politikası ve
+görselleri bir arada. Ortak tasarım `assets/` altından gelir.
 
-Hayır. `app-ads.txt` **uygulama başına değil, alan adı başına** bir dosyadır ve
-mutlaka alan adının kökünde olmalıdır:
+## Uygulama bilgileri
 
-```text
-https://onurciner.github.io/app-ads.txt
-```
+### Trip Guide
 
-Aynı AdMob hesabındaki (`pub-5561712403560208`) tüm uygulamalar bu tek dosyayı
-kullanır. Yeni bir uygulama için `tripmate/app-ads.txt` gibi bir dosya
-oluşturulmaz. Uygulamanın Play listing'inde geliştirici sitesi olarak
-`https://onurciner.github.io` (veya altındaki bir sayfa) gösterildiği sürece
-AdMob dosyayı kökte arar.
+- Paket: `com.roiteam.tripmate`
+- Tür: Seyahat planlayıcı
+- Google Play: <https://play.google.com/store/apps/details?id=com.roiteam.tripmate>
+- Gizlilik: `https://onurciner.com/tripmate/privacy/`
+- Gelir modeli: Google AdMob reklamları
+- Öne çıkanlar: 200+ şehir, gün gün rota, yerel lezzetler, ortak bütçe, çevrimdışı planlar
 
-İleride farklı bir AdMob hesabıyla çalışan bir uygulama olursa, o hesabın
-publisher ID'si **aynı kök dosyaya** ikinci satır olarak eklenir:
+### InstaSave
 
-```text
-google.com, pub-5561712403560208, DIRECT, f08c47fec0942fa0
-google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
-```
+- Paket: `com.roiteam.instadownload`
+- Tür: Reels & video indirici
+- Google Play: <https://play.google.com/store/apps/details?id=com.roiteam.instadownload>
+- Gizlilik: `https://onurciner.com/instasave/privacy/`
+- Gelir modeli: Mevcut sürümde reklam yok
+- Öne çıkanlar: panodan otomatik algılama, Reels/video/fotoğraf/carousel, giriş ve izin yok
 
 ## Yeni uygulama ekleme
 
-1. `tripmate/` klasörünü kopyalayıp yeni uygulama adıyla yeniden adlandır.
-2. `index.html` ve `privacy/index.html` içindeki uygulama adı, paket adı ve
-   iletişim bilgilerini güncelle.
-3. Ana dizindeki `index.html` dosyasına yeni uygulama kartını ekle.
-4. Play Console'da gizlilik politikası URL'sini
-   `https://onurciner.github.io/YENI_UYGULAMA/privacy/` yap.
-5. `app-ads.txt` dosyasına dokunma; aynı AdMob hesabındaysa kök dosya yeterli.
+### 1. Klasörü oluştur
+
+Mevcut bir uygulamayı kopyalamak en hızlı yoldur:
+
+```bash
+cp -R tripmate yeni-app
+```
+
+Ardından `yeni-app/` içindeki metinleri, paket adını, mağaza linkini ve
+görselleri değiştir. Eski gizlilik metnini yeni uygulamanın gerçek veri
+uygulamalarına göre güncelle; kopyaladığın metni olduğu gibi bırakma.
+
+### 2. Görselleri hazırla
+
+| Görsel | Boyut | Not |
+| --- | --- | --- |
+| `icon.webp` | 512×512 | Uygulama ikonu, WebP |
+| `icon.png` | 512×512 | OG/favicon ve yedek kullanım |
+| `screens/shot-01..04.webp` | 540×960 | Mağaza ekran görüntüleri, 9:16 |
+| `screen-hero.webp` | 540×866 veya 540×960 | Tanıtım sayfasındaki büyük ekran |
+| `og-*.png` | 1200×630 | Sosyal paylaşım görseli |
+
+Görselleri uygulama klasörünün `assets/` dizinine koy. Tüm sayfalar yerel
+görsel kullanır; harici görsel/font/CDN yoktur.
+
+### 3. Tanıtım sayfasını güncelle
+
+`yeni-app/index.html` içinde:
+
+- `<title>`, `meta description`, canonical ve OG etiketleri
+- `.app-hero__identity` içindeki ikon, tür ve paket adı
+- `h1`, tagline, açıklama, özellik kartları, galeri, SSS ve CTA
+- Google Play linki
+- `privacy/` bağlantısı
+- JSON-LD `SoftwareApplication` alanları
+
+Tema rengi için `<body>` sınıfını değiştir:
+
+```html
+<body class="app-page app-page--trip">   <!-- açık tema -->
+<body class="app-page app-page--insta">  <!-- koyu tema -->
+```
+
+Yeni bir tema gerekiyorsa `assets/css/app.css` içindeki
+`.app-page--trip` / `.app-page--insta` bloklarını örnek al.
+
+### 4. Gizlilik politikasını güncelle
+
+`yeni-app/privacy/index.html`:
+
+- Uygulama adı, paket adı, veri sorumlusu ve iletişim e-postası
+- Gerçekten işlenen veriler, izinler, üçüncü taraflar, saklama süreleri
+- Türkçe ve İngilizce bölümler
+- “Son güncelleme” tarihi
+- Play Console'a girilecek URL:
+  `https://onurciner.com/yeni-app/privacy/`
+
+Play Console, gizlilik politikası URL'sinin herkese açık ve erişilebilir
+olmasını ister. Sayfa sunucu tarafında statik HTML olarak yayınlandığı için
+JavaScript kapalıyken de okunabilir.
+
+### 5. Ana sayfaya kart ekle
+
+`index.html` içindeki `.app-list` bloğunda bir `article.app-showcase` kartı
+kopyala ve şunları değiştir:
+
+- `app-showcase--trip` / `app-showcase--insta` sınıfı
+- ikon ve ekran görüntüsü yolları
+- uygulama adı, açıklama, özellik listesi
+- tanıtım, Google Play ve gizlilik linkleri
+
+Kartın görselinde kullanılan ekran görüntüsü `screen-hero.webp` dosyasıdır.
+Mağaza görselleri galeri için `assets/screens/` altında durur.
+
+### 6. Sitemap ve footer
+
+- `sitemap.xml` dosyasına yeni uygulama ve gizlilik URL'lerini ekle.
+- İstersen ana sayfa ve uygulama sayfalarının footer linklerine ekle.
+- `app-ads.txt` dosyasına **dokunma**. Aynı AdMob hesabındaki tüm uygulamalar
+  kökteki tek dosyayı kullanır. Farklı bir AdMob hesabı eklenirse aynı kök
+  dosyaya ikinci satır olarak publisher ID eklenir.
+
+## Yerel önizleme
+
+```bash
+python3 -m http.server 8090
+```
+
+Sonra <http://127.0.0.1:8090/> adresini aç. `file://` ile açmak yerine küçük
+bir HTTP sunucusu kullan; fontlar ve göreli yollar böyle daha doğru test edilir.
 
 ## Yayınlama
 
-Değişiklikleri `main` dalına push etmek yeterli:
+`main` dalına push etmek yeterlidir:
 
 ```bash
 git add .
-git commit -m "Update developer site"
+git commit -m "Update Onur Ciner site"
 git push origin main
 ```
 
-GitHub Pages birkaç saniye içinde yeni sürümü yayınlar.
+GitHub Pages birkaç saniye içinde yeni sürümü yayınlar. GitHub Pages ayarında
+custom domain `onurciner.com` olarak tanımlıdır; `CNAME` dosyası da bunu
+belgeler. HTTPS'in zorunlu olması için GitHub Pages → Settings → Custom domain
+bölümünde **Enforce HTTPS** açık olmalıdır.
 
-## Kontrol
+## Tasarım notları
 
-```bash
-curl -i https://onurciner.github.io/app-ads.txt
-curl -I https://onurciner.github.io/tripmate/privacy/
+- **Tipografi:** Fraunces (başlıklar, italik vurgular) + Manrope (metin).
+  Fontlar `assets/fonts/` altında yerel olarak barındırılır.
+- **Palet:** sıcak kâğıt (`#f3eee4`), mürekkep (`#151310`), terracotta
+  (`#c95435`), Trip Guide için lacivert, InstaSave için gece moru/pembe.
+- **Hareket:** yalnızca CSS + küçük bir IntersectionObserver. `prefers-reduced-motion`
+  desteklenir; analitik, çerez veya üçüncü taraf script yoktur.
+- **Erişilebilirlik:** skip link, klavye odakları, `aria` etiketleri, alternatif
+  metinler, 44px+ dokunma hedefleri, mobilde yatay kaydırmalı galeri/TOC.
+
+## app-ads.txt mantığı
+
+`app-ads.txt` uygulama başına değil, **alan adı başına** bir dosyadır ve kökte
+olmalıdır:
+
+```text
+https://onurciner.com/app-ads.txt
 ```
+
+Aynı AdMob hesabındaki (`pub-5561712403560208`) tüm uygulamalar bu tek dosyayı
+kullanır. Yeni uygulama için `yeni-app/app-ads.txt` oluşturulmaz. Play
+listing'inde geliştirici sitesi olarak `https://onurciner.com` gösterildiği
+sürece AdMob dosyayı kökte arar.
+
+## Kontrol listesi
+
+- [ ] `https://onurciner.com/app-ads.txt` 200 dönüyor
+- [ ] `https://onurciner.com/tripmate/privacy/` 200 dönüyor
+- [ ] `https://onurciner.com/instasave/privacy/` 200 dönüyor
+- [ ] Yeni uygulama için Play Console gizlilik URL'si güncellendi
+- [ ] Mobilde yatay taşma yok, menü ve galeri çalışıyor
+- [ ] OG görseli 1200×630 ve sosyal önizlemede doğru görünüyor
