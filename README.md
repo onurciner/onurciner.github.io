@@ -38,7 +38,7 @@ Eski bağlantılar korunur:
 │   │   ├── app.css               # Uygulama tanıtım sayfaları
 │   │   └── privacy.css           # Gizlilik dokümanları
 │   ├── js/site.js                # Menü, scroll animasyonları, galeri, TOC
-│   ├── fonts/                    # Yerel Sora + Manrope dosyaları
+│   ├── fonts/                    # Yerel Manrope font dosyaları
 │   └── img/                      # Favicon, apple-touch-icon, OG görseli
 │
 ├── tripmate/                     # Trip Guide modülü
@@ -206,7 +206,7 @@ bölümünde **Enforce HTTPS** açık olmalıdır.
 
 ## Tasarım notları
 
-- **Tipografi:** Sora (başlıklar, düz ve net) + Manrope (metin).
+- **Tipografi:** Tek font ailesi: Manrope. Başlıklar 600/700, metin 400–600 ağırlıklarla kullanılır.
   Fontlar `assets/fonts/` altında yerel olarak barındırılır.
 - **Palet:** gece siyahı (`#080808`), sıcak kırık beyaz (`#f4efe6`),
   amber (`#e07a5f`), Trip Guide için derin petrol mavisi, InstaSave için

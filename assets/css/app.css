@@ -178,7 +178,7 @@
 .app-hero__name .eyebrow__dot { background: var(--page-accent-2); box-shadow: 0 0 0 5px color-mix(in srgb, var(--page-accent-2) 14%, transparent); }
 .app-hero h1 {
   margin: 0;
-  font-family: var(--font-display);
+  font-family: var(--font-sans);
   font-size: clamp(3.4rem, 6.6vw, 6.2rem);
   font-weight: 600;
   letter-spacing: -0.058em;
@@ -188,7 +188,7 @@
   max-width: 14ch;
   margin-bottom: 22px;
   color: var(--page-accent);
-  font-family: var(--font-display);
+  font-family: var(--font-sans);
   font-size: clamp(1.6rem, 3vw, 2.3rem);
   font-weight: 600;
   letter-spacing: -0.045em;
@@ -372,7 +372,7 @@
 }
 .stat b {
   color: var(--page-ink);
-  font-family: var(--font-display);
+  font-family: var(--font-sans);
   font-size: clamp(1.9rem, 3.4vw, 2.8rem);
   font-weight: 600;
   letter-spacing: -0.045em;
@@ -414,14 +414,14 @@
 }
 .app-section__kicker b {
   color: var(--page-accent);
-  font-family: var(--font-display);
+  font-family: var(--font-sans);
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0;
 }
 .app-section h2 {
   max-width: 17ch;
-  font-family: var(--font-display);
+  font-family: var(--font-sans);
   font-size: clamp(2.2rem, 4.3vw, 3.7rem);
   font-weight: 600;
   letter-spacing: -0.048em;
@@ -466,7 +466,7 @@
   margin-bottom: auto;
   padding-bottom: 22px;
   color: var(--page-accent);
-  font-family: var(--font-display);
+  font-family: var(--font-sans);
   font-size: 12px;
   letter-spacing: 0.03em;
 }
@@ -606,7 +606,7 @@
 .privacy-band__seal svg { width: 22px; height: 22px; }
 .privacy-band h2 {
   margin-bottom: 5px;
-  font-family: var(--font-display);
+  font-family: var(--font-sans);
   font-size: clamp(1.4rem, 2.4vw, 2rem);
   font-weight: 600;
   letter-spacing: -0.035em;
@@ -640,7 +640,7 @@
 .faq summary::after {
   content: "+";
   color: var(--page-accent);
-  font-family: var(--font-display);
+  font-family: var(--font-sans);
   font-size: 22px;
   font-weight: 400;
   line-height: 1;
@@ -676,7 +676,7 @@
 .app-cta h2 {
   max-width: 18ch;
   margin: 0 auto 12px;
-  font-family: var(--font-display);
+  font-family: var(--font-sans);
   font-size: clamp(2rem, 4vw, 3.4rem);
   font-weight: 600;
   letter-spacing: -0.05em;
@@ -725,7 +725,7 @@
   place-items: center;
   border: 1px solid var(--page-line-strong);
   border-radius: 50%;
-  font-family: var(--font-display);
+  font-family: var(--font-sans);
   font-size: 11px;
 }
 
