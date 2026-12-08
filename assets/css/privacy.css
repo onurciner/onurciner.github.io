@@ -108,7 +108,7 @@
   letter-spacing: -0.055em;
   line-height: 0.98;
 }
-.doc-hero h1 em { color: var(--doc-accent); font-weight: 400; }
+.doc-hero h1 .accent { color: var(--doc-accent); font-weight: inherit; }
 .doc-hero__lead {
   max-width: 62ch;
   color: var(--muted);
@@ -444,7 +444,7 @@
   .doc-hero { padding: 0 0 20px; border: 0; }
   .doc-hero::before { display: none; }
   .doc-hero h1,
-  .doc-hero h1 em,
+  .doc-hero h1 .accent,
   .doc-body h2,
   .doc-body h3,
   .doc-body p,

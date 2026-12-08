@@ -63,10 +63,9 @@ body.home::after {
   letter-spacing: -0.055em;
   line-height: 0.95;
 }
-.hero h1 em {
-  display: inline-block;
+.hero h1 .accent {
   color: var(--coral);
-  font-weight: 400;
+  font-weight: inherit;
 }
 .hero__lead {
   max-width: 53ch;
@@ -367,7 +366,7 @@ body.home::after {
   letter-spacing: -0.052em;
   line-height: 0.98;
 }
-.section-head h2 em { color: var(--coral); font-weight: 400; }
+.section-head h2 .accent { color: var(--coral); font-weight: inherit; }
 .section-head__side {
   display: block;
   max-width: 390px;
@@ -747,7 +746,7 @@ body.home::after {
   letter-spacing: -0.05em;
   line-height: 1.02;
 }
-.approach__quote em { color: var(--coral); font-weight: 400; }
+.approach__quote .accent { color: var(--coral); font-weight: inherit; }
 .approach__quote-footer {
   display: flex;
   align-items: center;
@@ -865,7 +864,7 @@ body.home::after {
   letter-spacing: -0.058em;
   line-height: 0.96;
 }
-.contact-panel h2 em { color: var(--gold); font-weight: 400; }
+.contact-panel h2 .accent { color: var(--gold); font-weight: inherit; }
 .contact-panel__lead {
   max-width: 48ch;
   margin-bottom: 34px;

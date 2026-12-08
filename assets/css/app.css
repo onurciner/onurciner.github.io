@@ -427,7 +427,7 @@
   letter-spacing: -0.048em;
   line-height: 1;
 }
-.app-section h2 em { color: var(--page-accent); font-weight: 400; }
+.app-section h2 .accent { color: var(--page-accent); font-weight: inherit; }
 .app-section__intro {
   max-width: 54ch;
   margin-top: 14px;
@@ -682,7 +682,7 @@
   letter-spacing: -0.05em;
   line-height: 1;
 }
-.app-cta h2 em { color: var(--page-accent-2); font-weight: 400; }
+.app-cta h2 .accent { color: var(--page-accent-2); font-weight: inherit; }
 .app-cta p {
   margin: 0 auto 24px;
   color: color-mix(in srgb, var(--page-bg) 62%, transparent);
@@ -785,7 +785,7 @@
 }
 
 /* Dark CTA contrast corrections */
-.app-page--trip .app-cta h2 em { color: #b95836; }
+.app-page--trip .app-cta h2 .accent { color: #b95836; }
 .app-page--insta .app-cta p {
   color: color-mix(in srgb, var(--page-ink) 62%, transparent);
 }
