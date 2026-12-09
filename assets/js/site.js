@@ -198,7 +198,6 @@
     var chips = Array.prototype.slice.call(directory.querySelectorAll("[data-filter]"));
     var search = directory.querySelector("[data-app-search]");
     var empty = directory.querySelector("[data-app-empty]");
-    var countNodes = directory.querySelectorAll("[data-filter-count]");
     if (!cards.length || !chips.length) return;
 
     var activeFilter = "all";
@@ -234,10 +233,6 @@
 
         card.hidden = !visible;
         if (visible && !isPlaceholder) shown += 1;
-      });
-
-      countNodes.forEach(function (node) {
-        node.textContent = String(shown);
       });
 
       if (empty) empty.hidden = shown !== 0;
