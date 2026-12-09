@@ -34,7 +34,7 @@ Eski bağlantılar korunur:
 ├── assets/
 │   ├── css/
 │   │   ├── base.css              # Fontlar, renkler, navigasyon, butonlar, footer
-│   │   ├── home.css              # Ana sayfa: hero, uygulama kartları, iletişim
+│   │   ├── home.css              # Ana sayfa: minimal uygulama dizini
 │   │   ├── app.css               # Uygulama tanıtım sayfaları
 │   │   └── privacy.css           # Gizlilik dokümanları
 │   ├── js/site.js                # Menü, scroll animasyonları, galeri, TOC
@@ -211,7 +211,7 @@ bölümünde **Enforce HTTPS** açık olmalıdır.
 - **Palet:** gece siyahı (`#080808`), sıcak kırık beyaz (`#f4efe6`),
   amber (`#e07a5f`), Trip Guide için derin petrol mavisi, InstaSave için
   gece moru/pembe.
-- **Uygulama dizini:** 3 sütunlu grid, kategori filtreleri ve arama.
+- **Uygulama dizini:** Ana sayfa hero/hakkımda içermez; ilk ekranda 3 sütunlu grid, kategori filtreleri ve arama görünür.
   Masaüstünde 3, tablette 2, mobilde 1 sütuna düşer; 100+ uygulama için
   sayfa yapısını değiştirmeden büyüyebilir.
 - **Hareket:** yalnızca CSS + küçük bir IntersectionObserver. `prefers-reduced-motion`

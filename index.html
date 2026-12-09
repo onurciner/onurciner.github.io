@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Onur Ciner — Bağımsız uygulama geliştirici</title>
-<meta name="description" content="Onur Ciner tarafından geliştirilen Trip Guide ve InstaSave. Sade, hızlı ve gizliliğe saygılı Android uygulamaları.">
+<title>Onur Ciner — Uygulamalar</title>
+<meta name="description" content="Onur Ciner tarafından geliştirilen uygulamalar: Trip Guide ve InstaSave.">
 <meta name="theme-color" content="#080808">
 <meta name="author" content="Onur Ciner">
 <meta name="robots" content="index,follow">
@@ -15,18 +15,18 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="Onur Ciner">
-<meta property="og:title" content="Onur Ciner — Bağımsız uygulama geliştirici">
-<meta property="og:description" content="Sade arayüzler, iyi hissettiren uygulamalar. Trip Guide ve InstaSave'i keşfedin.">
+<meta property="og:title" content="Onur Ciner — Uygulamalar">
+<meta property="og:description" content="Trip Guide ve InstaSave. Sade, hızlı ve gizliliğe saygılı Android uygulamaları.">
 <meta property="og:url" content="https://onurciner.com/">
 <meta property="og:image" content="https://onurciner.com/assets/img/og-home.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Onur Ciner — Bağımsız uygulama geliştirici">
+<meta property="og:image:alt" content="Onur Ciner — Uygulamalar">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Onur Ciner — Bağımsız uygulama geliştirici">
-<meta name="twitter:description" content="Sade arayüzler, iyi hissettiren uygulamalar. Trip Guide ve InstaSave'i keşfedin.">
+<meta name="twitter:title" content="Onur Ciner — Uygulamalar">
+<meta name="twitter:description" content="Trip Guide ve InstaSave. Sade, hızlı ve gizliliğe saygılı Android uygulamaları.">
 <meta name="twitter:image" content="https://onurciner.com/assets/img/og-home.png">
-<meta name="twitter:image:alt" content="Onur Ciner — Bağımsız uygulama geliştirici">
+<meta name="twitter:image:alt" content="Onur Ciner — Uygulamalar">
 
 <link rel="stylesheet" href="assets/css/base.css">
 <link rel="stylesheet" href="assets/css/home.css">
@@ -35,260 +35,116 @@
 <body class="home">
 <a class="skip-link" href="#main">İçeriğe geç</a>
 
-<header class="site-header">
+<header class="site-header site-header--home">
   <div class="wrap site-header__inner">
     <a class="brand" href="./" aria-label="Onur Ciner ana sayfa">
       <span class="brand__mark" aria-hidden="true">OC</span>
       <span class="brand__text">
         <span class="brand__name">Onur Ciner</span>
-        <span class="brand__sub">Independent apps</span>
+        <span class="brand__sub">Apps</span>
       </span>
     </a>
-
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menüyü aç">
-      <span class="nav-toggle__lines" aria-hidden="true"><span></span><span></span></span>
-    </button>
-
-    <nav class="nav__menu" id="site-menu" aria-label="Ana menü">
-      <a href="#apps">Uygulamalar</a>
-      <a href="#approach">Yaklaşım</a>
-      <a href="#contact">İletişim</a>
-      <a class="button button--dark button--sm" href="mailto:onur.ciner@hotmail.com">Merhaba de</a>
-    </nav>
+    <a class="home-contact" href="mailto:onur.ciner@hotmail.com">
+      İletişim
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
   </div>
 </header>
 
-<main id="main">
-  <section class="hero">
-    <div class="wrap hero__grid">
-      <div class="hero__content">
-        <p class="eyebrow" data-reveal><span class="eyebrow__dot"></span> Bağımsız uygulama geliştirici · Türkiye</p>
-        <h1 data-reveal style="--delay:1">Sade arayüzler.<br><span class="accent">İyi hissettiren</span><br>uygulamalar.</h1>
-        <p class="hero__lead" data-reveal style="--delay:2">Merhaba, ben <strong>Onur Ciner</strong>. Günlük hayatı kolaylaştıran Android uygulamaları tasarlıyor ve geliştiriyorum. Hesap istemeyen, verini cihazında tutan ve işini sessizce yapan uygulamalar.</p>
-        <div class="hero__actions" data-reveal style="--delay:3">
-          <a class="button button--dark" href="#apps">
-            Uygulamaları keşfet
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v16m0 0 6-6m-6 6-6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-          <a class="button button--ghost" href="mailto:onur.ciner@hotmail.com">
-            Merhaba de
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
+<main id="main" class="home-main">
+  <section class="wrap directory" id="apps" data-app-directory>
+    <header class="directory__head">
+      <div class="directory__title">
+        <h1>Uygulamalar</h1>
+        <span class="directory__count"><strong data-app-count>2</strong> uygulama</span>
+      </div>
+      <div class="directory__tools">
+        <div class="filter-chips" role="group" aria-label="Uygulama kategorileri">
+          <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">Tümü <span data-filter-count>2</span></button>
+          <button class="filter-chip" type="button" data-filter="travel" aria-pressed="false">Seyahat</button>
+          <button class="filter-chip" type="button" data-filter="media" aria-pressed="false">Medya</button>
         </div>
-        <div class="hero__meta" data-reveal style="--delay:4">
-          <span><i class="live-dot" aria-hidden="true"></i> Google Play'de yayında</span>
-          <span><span data-app-count>2</span> uygulama</span>
-          <span>Gizlilik odaklı</span>
-        </div>
+        <label class="app-search">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <input type="search" placeholder="Uygulama ara" aria-label="Uygulama ara" data-app-search>
+        </label>
       </div>
+    </header>
 
-      <div class="hero__art" data-parallax aria-hidden="true">
-        <span class="art-orbit"></span>
-        <span class="art-center"><span>OC</span></span>
-        <span class="orbit-dot orbit-dot--one"></span>
-        <span class="orbit-dot orbit-dot--two"></span>
-        <svg class="orbit-cross" viewBox="0 0 18 18" fill="none"><path d="M9 0v18M0 9h18" stroke="currentColor" stroke-width="1"/></svg>
-
-        <div class="app-orb app-orb--trip">
-          <img src="tripmate/assets/icon.webp" alt="" width="512" height="512">
-        </div>
-        <div class="app-orb app-orb--insta">
-          <img src="instasave/assets/icon.webp" alt="" width="512" height="512">
-        </div>
-
-        <span class="app-chip app-chip--trip">Trip Guide</span>
-        <span class="app-chip app-chip--insta">InstaSave</span>
-        <span class="app-chip app-chip--play">Google Play</span>
-      </div>
-    </div>
-  </section>
-
-  <div class="ticker" aria-hidden="true">
-    <div class="ticker__track">
-      <div class="ticker__group">
-        <span class="ticker__item">Trip Guide</span>
-        <span class="ticker__item">InstaSave</span>
-        <span class="ticker__item">Gizlilik önce</span>
-        <span class="ticker__item">200+ şehir</span>
-        <span class="ticker__item">Hesapsız deneyim</span>
-        <span class="ticker__item">Türkiye'den dünyaya</span>
-      </div>
-      <div class="ticker__group">
-        <span class="ticker__item">Trip Guide</span>
-        <span class="ticker__item">InstaSave</span>
-        <span class="ticker__item">Gizlilik önce</span>
-        <span class="ticker__item">200+ şehir</span>
-        <span class="ticker__item">Hesapsız deneyim</span>
-        <span class="ticker__item">Türkiye'den dünyaya</span>
-      </div>
-    </div>
-  </div>
-
-  <section class="section section--apps" id="apps">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="section-head__index"><b>01</b> Uygulamalar</div>
-        <h2 data-reveal>Cebinizdeki <span class="accent">iyi fikirler.</span></h2>
-        <p class="section-head__side" data-reveal style="--delay:1">Şu an <strong data-app-count>2</strong> uygulama yayında. Yenileri yolda; her biri tek bir işi sade, hızlı ve gizliliğe saygılı şekilde yapmak için tasarlanıyor.</p>
-      </div>
-
-      <div class="app-directory" data-app-directory>
-        <div class="app-toolbar">
-          <div class="filter-chips" role="group" aria-label="Uygulama kategorileri">
-            <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">Tümü <span data-filter-count>2</span></button>
-            <button class="filter-chip" type="button" data-filter="travel" aria-pressed="false">Seyahat</button>
-            <button class="filter-chip" type="button" data-filter="media" aria-pressed="false">Medya</button>
+    <div class="app-directory">
+      <div class="app-grid" data-app-grid>
+        <!-- Yeni uygulama: aşağıdaki iki uygulama kartından birini kopyala, içeriği ve linkleri güncelle. -->
+        <article class="app-card" data-app-card data-category="travel" data-name="Trip Guide" style="--card-accent:#8ecae6">
+          <a class="app-card__overlay" href="tripmate/" aria-label="Trip Guide uygulamasını keşfet"></a>
+          <span class="app-card__watermark" aria-hidden="true">TG</span>
+          <div class="app-card__top">
+            <img class="app-card__icon" src="tripmate/assets/icon.webp" alt="Trip Guide uygulama ikonu" width="64" height="64">
+            <span class="app-card__badge">Google Play</span>
           </div>
-          <label class="app-search">
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-            <input type="search" placeholder="Uygulama ara" aria-label="Uygulama ara" data-app-search>
-          </label>
-        </div>
-
-        <div class="app-grid" data-app-grid>
-          <!-- Yeni uygulama: aşağıdaki iki uygulama kartından birini kopyala, içeriği ve linkleri güncelle. -->
-          <article class="app-card" data-app-card data-category="travel" data-name="Trip Guide" style="--card-accent:#8ecae6">
-            <a class="app-card__overlay" href="tripmate/" aria-label="Trip Guide uygulamasını keşfet"></a>
-            <span class="app-card__watermark" aria-hidden="true">TG</span>
-            <div class="app-card__top">
-              <img class="app-card__icon" src="tripmate/assets/icon.webp" alt="Trip Guide uygulama ikonu" width="64" height="64">
-              <span class="app-card__badge">Google Play</span>
+          <div class="app-card__body">
+            <p class="app-card__category">Seyahat planlayıcı</p>
+            <h2 class="app-card__title">Trip Guide</h2>
+            <p class="app-card__desc">200+ şehir, gün gün rota, yerel lezzetler ve ortak bütçe. Planın cihazında, çevrimdışı da yanında.</p>
+            <div class="app-card__tags">
+              <span>200+ şehir</span>
+              <span>Offline</span>
+              <span>Bütçe</span>
             </div>
-            <div class="app-card__body">
-              <p class="app-card__category">Seyahat planlayıcı</p>
-              <h3 class="app-card__title">Trip Guide</h3>
-              <p class="app-card__desc">200+ şehir, gün gün rota, yerel lezzetler ve ortak bütçe. Planın cihazında, çevrimdışı da yanında.</p>
-              <div class="app-card__tags">
-                <span>200+ şehir</span>
-                <span>Offline</span>
-                <span>Bütçe</span>
-              </div>
-            </div>
-            <div class="app-card__footer">
-              <span class="app-card__link">Keşfet
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </span>
-              <a class="app-card__privacy" href="tripmate/privacy/">Gizlilik</a>
-            </div>
-          </article>
-
-          <article class="app-card" data-app-card data-category="media" data-name="InstaSave" style="--card-accent:#e75ca3">
-            <a class="app-card__overlay" href="instasave/" aria-label="InstaSave uygulamasını keşfet"></a>
-            <span class="app-card__watermark" aria-hidden="true">IS</span>
-            <div class="app-card__top">
-              <img class="app-card__icon" src="instasave/assets/icon.webp" alt="InstaSave uygulama ikonu" width="64" height="64">
-              <span class="app-card__badge">Google Play</span>
-            </div>
-            <div class="app-card__body">
-              <p class="app-card__category">Reels &amp; video indirici</p>
-              <h3 class="app-card__title">InstaSave</h3>
-              <p class="app-card__desc">Herkese açık Instagram Reels, video ve fotoğraflarını tek dokunuşla galerine indir. Giriş yok, izin yok.</p>
-              <div class="app-card__tags">
-                <span>Giriş yok</span>
-                <span>İzin yok</span>
-                <span>Reklamsız</span>
-              </div>
-            </div>
-            <div class="app-card__footer">
-              <span class="app-card__link">Keşfet
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </span>
-              <a class="app-card__privacy" href="instasave/privacy/">Gizlilik</a>
-            </div>
-          </article>
-
-          <article class="app-card app-card--soon" data-app-card data-placeholder="true" data-category="soon" data-name="Yakında">
-            <span class="app-card__watermark" aria-hidden="true">+</span>
-            <div class="app-card__top">
-              <span class="app-card__soon-icon" aria-hidden="true">+</span>
-              <span class="app-card__badge">Yakında</span>
-            </div>
-            <div class="app-card__body">
-              <p class="app-card__category">Sıradaki fikir</p>
-              <h3 class="app-card__title">Yeni bir şey.</h3>
-              <p class="app-card__desc">Bir sonraki uygulama tasarım masasında. Yakında burada olacak.</p>
-            </div>
-            <div class="app-card__footer">
-              <a class="app-card__link" href="mailto:onur.ciner@hotmail.com">Merhaba de
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </a>
-              <span class="app-card__privacy">2026</span>
-            </div>
-          </article>
-        </div>
-
-        <p class="app-empty" data-app-empty hidden>Aradığın kriterde uygulama bulunamadı. <button class="app-empty__reset" type="button" data-filter-reset>Filtreleri temizle</button></p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="approach">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="section-head__index"><b>02</b> Yaklaşım</div>
-        <h2 data-reveal>İyi bir uygulama, <span class="accent">kullanıcıyı yormadan</span> işini yapar.</h2>
-        <p class="section-head__side" data-reveal style="--delay:1">Gösterişten çok netlik, karmaşadan çok sakinlik. Ürünlerin arkasındaki düşünce basit: ihtiyacı anında karşıla, sonra kenara çekil.</p>
-      </div>
-
-      <div class="approach">
-        <div class="approach__left" data-reveal>
-          <p class="approach__quote">“Tasarımda gösterişten çok <span class="accent">netlik</span>; kodda hızdan çok <span class="accent">güven</span>.”</p>
-          <span class="approach__quote-footer">Onur Ciner · bağımsız geliştirici</span>
-        </div>
-        <div class="approach__body" data-reveal style="--delay:1">
-          <p><strong>Tek kişilik bir stüdyo gibi çalışıyorum.</strong> Fikirden arayüze, veri modelinden mağaza yayınına kadar her adımı kendim tasarlıyor ve geliştiriyorum. Bu yüzden küçük detaylara takılıyorum: bir butonun ritmi, bir ekranın sakinliği, ilk açılıştaki his.</p>
-          <p>Uygulamalarımın ortak noktası basit: <strong>gereksiz hesap yok, gereksiz izin yok, gereksiz karmaşa yok.</strong> Veri mümkün olduğunca cihazda kalır; reklam varsa bunu açıkça söylerim. İyi ürün, kullanıcıyı kandırmadan da ayakta kalabilir.</p>
-          <span class="approach__signature">Onur Ciner</span>
-        </div>
-
-        <div class="principles">
-          <article class="principle" data-reveal>
-            <span class="principle__num">01</span>
-            <h3>Gizlilik varsayılan</h3>
-            <p>Hesap istemeyen, veriyi cihazda tutan ve yalnızca işi için gereken izinleri kullanan uygulamalar.</p>
-          </article>
-          <article class="principle" data-reveal style="--delay:1">
-            <span class="principle__num">02</span>
-            <h3>Sadelik bir özellik</h3>
-            <p>Az ekran, net akış, hızlı sonuç. Kullanıcıyı menülerde kaybetmeyen bir deneyim.</p>
-          </article>
-          <article class="principle" data-reveal style="--delay:2">
-            <span class="principle__num">03</span>
-            <h3>Şeffaf deneyim</h3>
-            <p>Neyin reklamla desteklendiği, neyin cihazda kaldığı ve hangi verinin işlendiği açıkça yazılı.</p>
-          </article>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section contact-section" id="contact">
-    <div class="wrap">
-      <div class="contact-panel" data-reveal>
-        <p class="eyebrow eyebrow--light"><span class="eyebrow__dot"></span> 03 — İletişim</p>
-        <h2>Bir fikir, bir soru,<br><span class="accent">bir merhaba?</span></h2>
-        <p class="contact-panel__lead">Yeni bir uygulama fikri, geri bildirim ya da sadece merhaba demek için yazabilirsin. Genellikle birkaç gün içinde dönüş yaparım.</p>
-        <a class="contact-panel__email" href="mailto:onur.ciner@hotmail.com">
-          onur.ciner@hotmail.com
-          <span aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </a>
-        <div class="contact-panel__bottom">
-          <div class="contact-panel__links">
-            <a href="https://github.com/onurciner" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-              GitHub
-            </a>
-            <a href="#apps">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3.5v17c0 .6.7 1 1.2.7l14-8.5c.5-.3.5-1 0-1.3l-14-8.5c-.5-.3-1.2 0-1.2.6Z"/></svg>
-              Google Play'de uygulamalar
-            </a>
-            <a href="app-ads.txt">app-ads.txt</a>
           </div>
-          <span class="contact-panel__note">Türkiye'den · GMT+3</span>
-        </div>
+          <div class="app-card__footer">
+            <span class="app-card__link">Keşfet
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <a class="app-card__privacy" href="tripmate/privacy/">Gizlilik</a>
+          </div>
+        </article>
+
+        <article class="app-card" data-app-card data-category="media" data-name="InstaSave" style="--card-accent:#e75ca3">
+          <a class="app-card__overlay" href="instasave/" aria-label="InstaSave uygulamasını keşfet"></a>
+          <span class="app-card__watermark" aria-hidden="true">IS</span>
+          <div class="app-card__top">
+            <img class="app-card__icon" src="instasave/assets/icon.webp" alt="InstaSave uygulama ikonu" width="64" height="64">
+            <span class="app-card__badge">Google Play</span>
+          </div>
+          <div class="app-card__body">
+            <p class="app-card__category">Reels &amp; video indirici</p>
+            <h2 class="app-card__title">InstaSave</h2>
+            <p class="app-card__desc">Herkese açık Instagram Reels, video ve fotoğraflarını tek dokunuşla galerine indir. Giriş yok, izin yok.</p>
+            <div class="app-card__tags">
+              <span>Giriş yok</span>
+              <span>İzin yok</span>
+              <span>Reklamsız</span>
+            </div>
+          </div>
+          <div class="app-card__footer">
+            <span class="app-card__link">Keşfet
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <a class="app-card__privacy" href="instasave/privacy/">Gizlilik</a>
+          </div>
+        </article>
+
+        <article class="app-card app-card--soon" data-app-card data-placeholder="true" data-category="soon" data-name="Yakında">
+          <span class="app-card__watermark" aria-hidden="true">+</span>
+          <div class="app-card__top">
+            <span class="app-card__soon-icon" aria-hidden="true">+</span>
+            <span class="app-card__badge">Yakında</span>
+          </div>
+          <div class="app-card__body">
+            <p class="app-card__category">Sıradaki</p>
+            <h2 class="app-card__title">Yeni uygulama.</h2>
+            <p class="app-card__desc">Sıradaki uygulama burada görünecek.</p>
+          </div>
+          <div class="app-card__footer">
+            <a class="app-card__link" href="mailto:onur.ciner@hotmail.com">İletişim
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <span class="app-card__privacy">2026</span>
+          </div>
+        </article>
       </div>
+
+      <p class="app-empty" data-app-empty hidden>Aradığın kriterde uygulama bulunamadı. <button class="app-empty__reset" type="button" data-filter-reset>Filtreleri temizle</button></p>
     </div>
   </section>
 </main>
@@ -306,7 +162,7 @@
       <a href="instasave/privacy/">InstaSave gizlilik</a>
       <a href="mailto:onur.ciner@hotmail.com">İletişim</a>
     </nav>
-    <p class="site-footer__fine">© <span data-year>2026</span> Onur Ciner. Tüm hakları saklıdır. Bu site çerez ve analitik kullanmaz.</p>
+    <p class="site-footer__fine">© <span data-year>2026</span> Onur Ciner. Bu site çerez ve analitik kullanmaz.</p>
   </div>
 </footer>
 

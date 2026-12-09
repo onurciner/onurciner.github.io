@@ -77,30 +77,6 @@
     nodes.forEach(function (node) { observer.observe(node); });
   }
 
-  /* ---------- Hero pointer parallax ---------- */
-  function initHeroParallax() {
-    var art = document.querySelector("[data-parallax]");
-    if (!art || reduceMotion.matches || !window.matchMedia("(pointer: fine)").matches) return;
-
-    var frame = null;
-    art.addEventListener("pointermove", function (event) {
-      if (frame) return;
-      frame = window.requestAnimationFrame(function () {
-        var rect = art.getBoundingClientRect();
-        var x = (event.clientX - rect.left) / rect.width - 0.5;
-        var y = (event.clientY - rect.top) / rect.height - 0.5;
-        art.style.setProperty("--mx", (x * 2).toFixed(3));
-        art.style.setProperty("--my", (y * 2).toFixed(3));
-        frame = null;
-      });
-    });
-
-    art.addEventListener("pointerleave", function () {
-      art.style.setProperty("--mx", "0");
-      art.style.setProperty("--my", "0");
-    });
-  }
-
   /* ---------- Screenshot galleries ---------- */
   function initGalleries() {
     document.querySelectorAll("[data-gallery]").forEach(function (gallery) {
@@ -304,7 +280,6 @@
   function init() {
     initNavigation();
     initReveal();
-    initHeroParallax();
     initGalleries();
     initDocToc();
     initYear();
