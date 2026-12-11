@@ -25,6 +25,11 @@
   --doc-accent-2: #a78bfa;
   --doc-wash: rgba(231, 92, 163, 0.12);
 }
+.doc-page--tiktok {
+  --doc-accent: #25f4ee;
+  --doc-accent-2: #fe2c55;
+  --doc-wash: rgba(37, 244, 238, 0.1);
+}
 
 .doc-hero {
   position: relative;
