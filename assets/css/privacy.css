@@ -30,6 +30,11 @@
   --doc-accent-2: #fe2c55;
   --doc-wash: rgba(37, 244, 238, 0.1);
 }
+.doc-page--youtube {
+  --doc-accent: #ff4d4d;
+  --doc-accent-2: #cc0000;
+  --doc-wash: rgba(255, 77, 77, 0.1);
+}
 
 .doc-hero {
   position: relative;

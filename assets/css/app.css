@@ -858,3 +858,65 @@
   background: var(--page-ink);
   color: var(--page-bg);
 }
+
+/* ---------- YouTube Save ---------- */
+.app-page--youtube {
+  --paper: #07070b;
+  --paper-2: #111118;
+  --paper-3: #181820;
+  --ink: #f7f5fa;
+  --ink-2: #dedbe6;
+  --muted: #b1adbe;
+  --line: rgba(255, 255, 255, 0.12);
+  --line-strong: rgba(255, 255, 255, 0.27);
+
+  --page-bg: #07070b;
+  --page-ink: #f7f5fa;
+  --page-muted: #b1adbe;
+  --page-line: rgba(255, 255, 255, 0.12);
+  --page-line-strong: rgba(255, 255, 255, 0.27);
+  --page-card: #111118;
+  --page-accent: #ff4d4d;
+  --page-accent-2: #3ddc84;
+  --page-wash: rgba(255, 0, 0, 0.1);
+  --header-bg: rgba(7, 7, 11, 0.82);
+}
+.app-page--youtube ::selection { background: #ff0000; color: #fff; }
+.app-page--youtube .button--ghost:hover { background: rgba(255, 255, 255, 0.06); }
+.app-page--youtube .button--primary {
+  background: linear-gradient(135deg, #ff0000, #cc0000);
+  color: #fff;
+  box-shadow: 0 14px 32px rgba(255, 0, 0, 0.26);
+}
+.app-page--youtube .button--primary:hover {
+  background: linear-gradient(135deg, #e60000, #b30000);
+  color: #fff;
+  box-shadow: 0 18px 38px rgba(255, 0, 0, 0.34);
+}
+.app-page--youtube .app-hero::before {
+  background:
+    radial-gradient(44% 54% at 24% 30%, rgba(255, 0, 0, 0.16), transparent 68%),
+    radial-gradient(46% 56% at 82% 24%, rgba(204, 0, 0, 0.2), transparent 68%);
+  filter: blur(24px);
+}
+.app-page--youtube .app-hero__tagline { color: #ff4d4d; }
+.app-page--youtube .app-cta {
+  background:
+    radial-gradient(58% 100% at 18% 0%, rgba(255, 0, 0, 0.22), transparent 65%),
+    radial-gradient(58% 100% at 82% 100%, rgba(154, 0, 0, 0.3), transparent 65%),
+    #0d0d14;
+  color: #f7f5fa;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+.app-page--youtube .app-cta h2 .accent { color: #ff4d4d; }
+.app-page--youtube .app-cta p {
+  color: color-mix(in srgb, var(--page-ink) 62%, transparent);
+}
+.app-page--youtube .app-cta__links a {
+  color: color-mix(in srgb, var(--page-ink) 64%, transparent);
+}
+.app-page--youtube .app-cta__links a:hover { color: var(--page-ink); }
+.app-page--youtube .app-cta .button--light {
+  background: var(--page-ink);
+  color: var(--page-bg);
+}

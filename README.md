@@ -15,6 +15,8 @@ GitHub Pages üzerinde yayınlanır; özel alan adı **onurciner.com**'dur.
 | InstaSave gizlilik | `https://onurciner.com/instasave/privacy/` |
 | TikTokSave | `https://onurciner.com/tiktoksave/` |
 | TikTokSave gizlilik | `https://onurciner.com/tiktoksave/privacy-policy/` |
+| YouTube Save | `https://onurciner.com/youtubesave/` |
+| YouTube Save gizlilik | `https://onurciner.com/youtubesave/privacy-policy/` |
 | app-ads.txt | `https://onurciner.com/app-ads.txt` |
 
 Eski bağlantılar korunur:
@@ -22,6 +24,7 @@ Eski bağlantılar korunur:
 - `/privacy/` → `/tripmate/privacy/`
 - `/instasave/privacy-policy/` → `/instasave/privacy/`
 - `/tiktoksave/privacy/` → `/tiktoksave/privacy-policy/`
+- `/youtubesave/privacy/` → `/youtubesave/privacy-policy/`
 
 ## Yapı
 
@@ -73,6 +76,16 @@ Eski bağlantılar korunur:
 │       ├── og-tiktok.png
 │       └── screens/shot-01..04.webp
 │
+├── youtubesave/                  # YouTube Save modülü
+│   ├── index.html
+│   ├── privacy-policy/index.html # TR + EN, Play URL'si (uygulama içinden de açılır)
+│   ├── privacy/index.html        # /youtubesave/privacy/ → privacy-policy/
+│   └── assets/
+│       ├── icon.webp / icon.png
+│       ├── screen-hero.webp
+│       ├── og-youtube.png
+│       └── screens/shot-01..04.webp
+│
 └── privacy/index.html            # Eski /privacy/ yönlendirmesi
 ```
 
@@ -107,6 +120,15 @@ görselleri bir arada. Ortak tasarım `assets/` altından gelir.
 - Gizlilik: `https://onurciner.com/tiktoksave/privacy-policy/`
 - Gelir modeli: Mevcut sürümde reklam yok
 - Öne çıkanlar: panodan otomatik algılama, video/fotoğraf/slayt, kısa TikTok linkleri, giriş ve izin yok
+
+### YouTube Save
+
+- Paket: `com.roiteam.youtubesave`
+- Tür: YouTube video/Shorts/ses indirici
+- Google Play: <https://play.google.com/store/apps/details?id=com.roiteam.youtubesave>
+- Gizlilik: `https://onurciner.com/youtubesave/privacy-policy/`
+- Gelir modeli: Google AdMob banner reklam + UMP onay formu
+- Öne çıkanlar: 1080p'ye kadar sesli video, sadece ses (M4A), Shorts, panodan otomatik algılama, giriş ve izin yok
 
 ## Yeni uygulama ekleme
 
@@ -229,7 +251,8 @@ bölümünde **Enforce HTTPS** açık olmalıdır.
   Fontlar `assets/fonts/` altında yerel olarak barındırılır.
 - **Palet:** gece siyahı (`#080808`), sıcak kırık beyaz (`#f4efe6`),
   amber (`#e07a5f`), Trip Guide için derin petrol mavisi, InstaSave için
-  gece moru/pembe, TikTokSave için siyah + turkuaz/pembe.
+  gece moru/pembe, TikTokSave için siyah + turkuaz/pembe,
+  YouTube Save için siyah + YouTube kırmızısı.
 - **Uygulama dizini:** Ana sayfa hero/hakkımda içermez; ilk ekranda 3 sütunlu grid, kategori filtreleri ve arama görünür.
   Masaüstünde 3, tablette 2, mobilde 1 sütuna düşer; 100+ uygulama için
   sayfa yapısını değiştirmeden büyüyebilir.
