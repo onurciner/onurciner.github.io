@@ -35,6 +35,11 @@
   --doc-accent-2: #cc0000;
   --doc-wash: rgba(255, 77, 77, 0.1);
 }
+.doc-page--x {
+  --doc-accent: #1d9bf0;
+  --doc-accent-2: #56c8ff;
+  --doc-wash: rgba(29, 155, 240, 0.1);
+}
 
 .doc-hero {
   position: relative;
@@ -524,4 +529,14 @@
   .doc-body section + section { padding-top: 24px; }
   .doc-body h2 { align-items: flex-start; flex-direction: column; gap: 5px; }
   .doc-contact { grid-template-columns: 1fr; }
+}
+
+.doc-body code {
+  padding: 0.1em 0.4em;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper-2);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.86em;
+  word-break: break-all;
 }

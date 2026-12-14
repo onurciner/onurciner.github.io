@@ -17,6 +17,8 @@ GitHub Pages üzerinde yayınlanır; özel alan adı **onurciner.com**'dur.
 | TikTokSave gizlilik | `https://onurciner.com/tiktoksave/privacy-policy/` |
 | YouTube Save | `https://onurciner.com/youtubesave/` |
 | YouTube Save gizlilik | `https://onurciner.com/youtubesave/privacy-policy/` |
+| XSave | `https://onurciner.com/xsave/` |
+| XSave gizlilik | `https://onurciner.com/xsave/privacy-policy/` |
 | app-ads.txt | `https://onurciner.com/app-ads.txt` |
 
 Eski bağlantılar korunur:
@@ -25,6 +27,7 @@ Eski bağlantılar korunur:
 - `/instasave/privacy-policy/` → `/instasave/privacy/`
 - `/tiktoksave/privacy/` → `/tiktoksave/privacy-policy/`
 - `/youtubesave/privacy/` → `/youtubesave/privacy-policy/`
+- `/xsave/privacy/` → `/xsave/privacy-policy/`
 
 ## Yapı
 
@@ -86,6 +89,16 @@ Eski bağlantılar korunur:
 │       ├── og-youtube.png
 │       └── screens/shot-01..04.webp
 │
+├── xsave/                        # XSave modülü
+│   ├── index.html
+│   ├── privacy-policy/index.html # TR + EN, Play URL'si
+│   ├── privacy/index.html        # /xsave/privacy/ → privacy-policy/
+│   └── assets/
+│       ├── icon.webp / icon.png
+│       ├── screen-hero.webp
+│       ├── og-x.png
+│       └── screens/shot-01..04.webp
+│
 └── privacy/index.html            # Eski /privacy/ yönlendirmesi
 ```
 
@@ -129,6 +142,16 @@ görselleri bir arada. Ortak tasarım `assets/` altından gelir.
 - Gizlilik: `https://onurciner.com/youtubesave/privacy-policy/`
 - Gelir modeli: Google AdMob banner reklam + UMP onay formu
 - Öne çıkanlar: 1080p'ye kadar sesli video, sadece ses (M4A), Shorts, panodan otomatik algılama, giriş ve izin yok
+
+### XSave
+
+- Paket: `com.roiteam.xsave`
+- Tür: X (Twitter) video/GIF/fotoğraf indirici
+- Google Play: <https://play.google.com/store/apps/details?id=com.roiteam.xsave>
+- Gizlilik: `https://onurciner.com/xsave/privacy-policy/`
+- Gelir modeli: Reklam yok
+- Veri kaynakları: X syndication uç noktası, yedek olarak FxTwitter API (gizlilik politikasında belirtildi)
+- Öne çıkanlar: kalite seçimi, çoklu medya / tümünü indir, panodan otomatik algılama, giriş ve izin yok
 
 ## Yeni uygulama ekleme
 
@@ -252,7 +275,7 @@ bölümünde **Enforce HTTPS** açık olmalıdır.
 - **Palet:** gece siyahı (`#080808`), sıcak kırık beyaz (`#f4efe6`),
   amber (`#e07a5f`), Trip Guide için derin petrol mavisi, InstaSave için
   gece moru/pembe, TikTokSave için siyah + turkuaz/pembe,
-  YouTube Save için siyah + YouTube kırmızısı.
+  YouTube Save için siyah + YouTube kırmızısı, XSave için siyah + X mavisi.
 - **Uygulama dizini:** Ana sayfa hero/hakkımda içermez; ilk ekranda 3 sütunlu grid, kategori filtreleri ve arama görünür.
   Masaüstünde 3, tablette 2, mobilde 1 sütuna düşer; 100+ uygulama için
   sayfa yapısını değiştirmeden büyüyebilir.
