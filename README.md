@@ -19,6 +19,8 @@ GitHub Pages üzerinde yayınlanır; özel alan adı **onurciner.com**'dur.
 | YouTube Save gizlilik | `https://onurciner.com/youtubesave/privacy-policy/` |
 | XSave | `https://onurciner.com/xsave/` |
 | XSave gizlilik | `https://onurciner.com/xsave/privacy-policy/` |
+| Bun Rush | `https://onurciner.com/bunrush/` |
+| Bun Rush gizlilik | `https://onurciner.com/bunrush/privacy-policy/` |
 | app-ads.txt | `https://onurciner.com/app-ads.txt` |
 
 Eski bağlantılar korunur:
@@ -28,6 +30,7 @@ Eski bağlantılar korunur:
 - `/tiktoksave/privacy/` → `/tiktoksave/privacy-policy/`
 - `/youtubesave/privacy/` → `/youtubesave/privacy-policy/`
 - `/xsave/privacy/` → `/xsave/privacy-policy/`
+- `/bunrush/privacy/` → `/bunrush/privacy-policy/`
 
 ## Yapı
 
@@ -99,6 +102,16 @@ Eski bağlantılar korunur:
 │       ├── og-x.png
 │       └── screens/shot-01..04.webp
 │
+├── bunrush/                      # Bun Rush (oyun) modülü
+│   ├── index.html
+│   ├── privacy-policy/index.html # TR + EN, Play URL'si
+│   ├── privacy/index.html        # /bunrush/privacy/ → privacy-policy/
+│   └── assets/
+│       ├── icon.webp / icon.png
+│       ├── screen-hero.webp
+│       ├── og-bunrush.png
+│       └── screens/shot-01..08.webp
+│
 └── privacy/index.html            # Eski /privacy/ yönlendirmesi
 ```
 
@@ -152,6 +165,15 @@ görselleri bir arada. Ortak tasarım `assets/` altından gelir.
 - Gelir modeli: Reklam yok
 - Veri kaynakları: X syndication uç noktası, yedek olarak FxTwitter API (gizlilik politikasında belirtildi)
 - Öne çıkanlar: kalite seçimi, çoklu medya / tümünü indir, panodan otomatik algılama, giriş ve izin yok
+
+### Bun Rush
+
+- Paket: `com.onurciner.bunrush` (diğerlerinden farklı olarak `com.onurciner` öneki)
+- Tür: Restoran / zaman yönetimi oyunu (ana sayfada "Oyun" kategorisi)
+- Google Play: <https://play.google.com/store/apps/details?id=com.onurciner.bunrush>
+- Gizlilik: `https://onurciner.com/bunrush/privacy-policy/`
+- Gelir modeli: Reklam ve uygulama içi satın alma yok
+- Veri: Hiç izin yok (INTERNET dahil), ilerleme yalnızca SharedPreferences'ta, `allowBackup="false"`
 
 ## Yeni uygulama ekleme
 
@@ -275,7 +297,8 @@ bölümünde **Enforce HTTPS** açık olmalıdır.
 - **Palet:** gece siyahı (`#080808`), sıcak kırık beyaz (`#f4efe6`),
   amber (`#e07a5f`), Trip Guide için derin petrol mavisi, InstaSave için
   gece moru/pembe, TikTokSave için siyah + turkuaz/pembe,
-  YouTube Save için siyah + YouTube kırmızısı, XSave için siyah + X mavisi.
+  YouTube Save için siyah + YouTube kırmızısı, XSave için siyah + X mavisi,
+  Bun Rush için koyu kahve + hardal/ketçap.
 - **Uygulama dizini:** Ana sayfa hero/hakkımda içermez; ilk ekranda 3 sütunlu grid, kategori filtreleri ve arama görünür.
   Masaüstünde 3, tablette 2, mobilde 1 sütuna düşer; 100+ uygulama için
   sayfa yapısını değiştirmeden büyüyebilir.

@@ -40,6 +40,11 @@
   --doc-accent-2: #56c8ff;
   --doc-wash: rgba(29, 155, 240, 0.1);
 }
+.doc-page--bun {
+  --doc-accent: #ffc83d;
+  --doc-accent-2: #f0532f;
+  --doc-wash: rgba(255, 200, 61, 0.1);
+}
 
 .doc-hero {
   position: relative;
