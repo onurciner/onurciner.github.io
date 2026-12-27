@@ -15,8 +15,8 @@ GitHub Pages üzerinde yayınlanır; özel alan adı **onurciner.com**'dur.
 | InstaSave gizlilik | `https://onurciner.com/instasave/privacy/` |
 | TikTokSave | `https://onurciner.com/tiktoksave/` |
 | TikTokSave gizlilik | `https://onurciner.com/tiktoksave/privacy-policy/` |
-| YouTube Save | `https://onurciner.com/youtubesave/` |
-| YouTube Save gizlilik | `https://onurciner.com/youtubesave/privacy-policy/` |
+| VideoSave | `https://onurciner.com/videosave/` |
+| VideoSave gizlilik | `https://onurciner.com/videosave/privacy-policy/` |
 | XSave | `https://onurciner.com/xsave/` |
 | XSave gizlilik | `https://onurciner.com/xsave/privacy-policy/` |
 | Bun Rush | `https://onurciner.com/bunrush/` |
@@ -28,7 +28,10 @@ Eski bağlantılar korunur:
 - `/privacy/` → `/tripmate/privacy/`
 - `/instasave/privacy-policy/` → `/instasave/privacy/`
 - `/tiktoksave/privacy/` → `/tiktoksave/privacy-policy/`
-- `/youtubesave/privacy/` → `/youtubesave/privacy-policy/`
+- `/youtubesave/` → `/videosave/`
+- `/youtubesave/privacy-policy/` → `/videosave/privacy-policy/`
+- `/youtubesave/privacy/` → `/videosave/privacy-policy/`
+- `/videosave/privacy/` → `/videosave/privacy-policy/`
 - `/xsave/privacy/` → `/xsave/privacy-policy/`
 - `/bunrush/privacy/` → `/bunrush/privacy-policy/`
 
@@ -82,16 +85,17 @@ Eski bağlantılar korunur:
 │       ├── og-tiktok.png
 │       └── screens/shot-01..04.webp
 │
-├── youtubesave/                  # YouTube Save modülü
+├── videosave/                    # VideoSave modülü
 │   ├── index.html
 │   ├── privacy-policy/index.html # TR + EN, Play URL'si (uygulama içinden de açılır)
-│   ├── privacy/index.html        # /youtubesave/privacy/ → privacy-policy/
+│   ├── privacy/index.html        # /videosave/privacy/ → privacy-policy/
 │   └── assets/
 │       ├── icon.webp / icon.png
 │       ├── screen-hero.webp
-│       ├── og-youtube.png
+│       ├── og-videosave.png
 │       └── screens/shot-01..04.webp
 │
+├── youtubesave/                  # Eski YouTube Save URL'leri → /videosave/ yönlendirmesi
 ├── xsave/                        # XSave modülü
 │   ├── index.html
 │   ├── privacy-policy/index.html # TR + EN, Play URL'si
@@ -147,14 +151,16 @@ görselleri bir arada. Ortak tasarım `assets/` altından gelir.
 - Gelir modeli: Mevcut sürümde reklam yok
 - Öne çıkanlar: panodan otomatik algılama, video/fotoğraf/slayt, kısa TikTok linkleri, giriş ve izin yok
 
-### YouTube Save
+### VideoSave
 
-- Paket: `com.roiteam.youtubesave`
-- Tür: YouTube video/Shorts/ses indirici
-- Google Play: <https://play.google.com/store/apps/details?id=com.roiteam.youtubesave>
-- Gizlilik: `https://onurciner.com/youtubesave/privacy-policy/`
-- Gelir modeli: Google AdMob banner reklam + UMP onay formu
-- Öne çıkanlar: 1080p'ye kadar sesli video, sadece ses (M4A), Shorts, panodan otomatik algılama, giriş ve izin yok
+- Paket: `com.roiteam.videosave` (eski `com.roiteam.youtubesave` uygulamasının Play uyumlu sürümü)
+- Tür: Doğrudan dosya indirici + cihazda video/ses birleştirici
+- Google Play: <https://play.google.com/store/apps/details?id=com.roiteam.videosave>
+- Gizlilik: `https://onurciner.com/videosave/privacy-policy/`
+- Gelir modeli: Reklam yok, analitik yok, giriş yok; yalnızca `INTERNET` izni
+- Öne çıkanlar: doğrudan dosya bağlantısı indirme (MP4, M4A, MP3, görsel, PDF, ZIP…), dosya bilgisi ve canlı ilerleme, cihazda video + ses birleştirme (MediaExtractor / MediaMuxer, yeniden kodlama yok), otomatik pano algılama, Paylaş menüsü, türüne göre otomatik klasör (Movies / Music / Pictures / Downloads → `VideoSave`), TR + EN koyu arayüz
+- Kaynak: Uygulama deposu `/Users/onurciner/AndroidStudioProjects/YouTubeSave` (mağaza metinleri `store-listing.txt`, gizlilik politikası `store-assets/privacy-policy/index.html`)
+- Not: Bilinen video platformu bağlantıları reddedilir; web sayfaları ve akış siteleri desteklenmez. Eski `/youtubesave/` URL'leri `/videosave/` adresine yönlendirilir.
 
 ### XSave
 
@@ -297,7 +303,7 @@ bölümünde **Enforce HTTPS** açık olmalıdır.
 - **Palet:** gece siyahı (`#080808`), sıcak kırık beyaz (`#f4efe6`),
   amber (`#e07a5f`), Trip Guide için derin petrol mavisi, InstaSave için
   gece moru/pembe, TikTokSave için siyah + turkuaz/pembe,
-  YouTube Save için siyah + YouTube kırmızısı, XSave için siyah + X mavisi,
+  VideoSave için siyah + kırmızı/yeşil, XSave için siyah + X mavisi,
   Bun Rush için koyu kahve + hardal/ketçap.
 - **Uygulama dizini:** Ana sayfa hero/hakkımda içermez; ilk ekranda 3 sütunlu grid, kategori filtreleri ve arama görünür.
   Masaüstünde 3, tablette 2, mobilde 1 sütuna düşer; 100+ uygulama için
@@ -326,6 +332,7 @@ sürece AdMob dosyayı kökte arar.
 - [ ] `https://onurciner.com/app-ads.txt` 200 dönüyor
 - [ ] `https://onurciner.com/tripmate/privacy/` 200 dönüyor
 - [ ] `https://onurciner.com/instasave/privacy/` 200 dönüyor
+- [ ] `https://onurciner.com/videosave/privacy-policy/` 200 dönüyor
 - [ ] Yeni uygulama için Play Console gizlilik URL'si güncellendi
 - [ ] Mobilde yatay taşma yok, menü ve galeri çalışıyor
 - [ ] OG görseli 1200×630 ve sosyal önizlemede doğru görünüyor
