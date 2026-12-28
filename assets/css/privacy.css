@@ -45,6 +45,11 @@
   --doc-accent-2: #f0532f;
   --doc-wash: rgba(255, 200, 61, 0.1);
 }
+.doc-page--aqua {
+  --doc-accent: #00c2ff;
+  --doc-accent-2: #34d399;
+  --doc-wash: rgba(0, 194, 255, 0.1);
+}
 
 .doc-hero {
   position: relative;
