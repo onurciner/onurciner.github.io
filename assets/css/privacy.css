@@ -50,6 +50,11 @@
   --doc-accent-2: #34d399;
   --doc-wash: rgba(0, 194, 255, 0.1);
 }
+.doc-page--chess {
+  --doc-accent: #58c67d;
+  --doc-accent-2: #e5c15a;
+  --doc-wash: rgba(63, 174, 99, 0.12);
+}
 
 .doc-hero {
   position: relative;

@@ -21,6 +21,8 @@ GitHub Pages üzerinde yayınlanır; özel alan adı **onurciner.com**'dur.
 | XSave gizlilik | `https://onurciner.com/xsave/privacy-policy/` |
 | AquaLog | `https://onurciner.com/aqualog/` |
 | AquaLog gizlilik | `https://onurciner.com/aqualog/privacy-policy/` |
+| ChessWatch | `https://onurciner.com/chesswatch/` |
+| ChessWatch gizlilik | `https://onurciner.com/chesswatch/privacy-policy/` |
 | Bun Rush | `https://onurciner.com/bunrush/` |
 | Bun Rush gizlilik | `https://onurciner.com/bunrush/privacy-policy/` |
 | app-ads.txt | `https://onurciner.com/app-ads.txt` |
@@ -36,6 +38,7 @@ Eski bağlantılar korunur:
 - `/videosave/privacy/` → `/videosave/privacy-policy/`
 - `/xsave/privacy/` → `/xsave/privacy-policy/`
 - `/aqualog/privacy/` → `/aqualog/privacy-policy/`
+- `/chesswatch/privacy/` → `/chesswatch/privacy-policy/`
 - `/bunrush/privacy/` → `/bunrush/privacy-policy/`
 
 ## Yapı
@@ -119,6 +122,16 @@ Eski bağlantılar korunur:
 │       ├── og-aqualog.png
 │       └── screens/shot-01..04.webp
 │
+├── chesswatch/                   # ChessWatch (HUAWEI Watch satranç) modülü
+│   ├── index.html
+│   ├── privacy-policy/index.html # TR + EN, AppGallery gizlilik URL'si
+│   ├── privacy/index.html        # /chesswatch/privacy/ → privacy-policy/
+│   └── assets/
+│       ├── icon.webp / icon.png
+│       ├── screen-hero.webp
+│       ├── og-chesswatch.png
+│       └── screens/shot-01..04.webp
+│
 ├── bunrush/                      # Bun Rush (oyun) modülü
 │   ├── index.html
 │   ├── privacy-policy/index.html # TR + EN, Play URL'si
@@ -196,6 +209,19 @@ görselleri bir arada. Ortak tasarım `assets/` altından gelir.
 - Veri: Hiçbir kişisel veri toplanmaz; internet ve izin yok. Su kayıtları (son 60 gün) ve günlük hedef yalnızca saatin özel uygulama deposunda (`internal://app/aqualog.json`) tutulur; uygulama kaldırılınca silinir.
 - Öne çıkanlar: 6 porsiyonla tek dokunuşla kayıt (150–750 ml), ilerleme halkası, 1–5 L günlük hedef (varsayılan 2,5 L), 7 günlük grafik/ortalama/geçmiş, son kaydı geri alma, bugünü sıfırlama
 - Kaynak: Uygulama deposu `/Users/onurciner/DevEcoStudioProjects/AquaLog` (`store_assets/listing.md`, `store_assets/privacy-policy.html`)
+
+### ChessWatch
+
+- Paket: `com.onurciner.chesswatch`
+- Platform: HarmonyOS lite wearable (HUAWEI WATCH Air üzerinde test edildi)
+- Tür: Saate karşı oynanan satranç oyunu (ana sayfada "Oyun" kategorisi)
+- AppGallery App ID: `6917625724508720461`
+- Mağaza: HUAWEI AppGallery — yayın linki eklendiğinde `/chesswatch/` sayfasındaki `appgallery.huawei.com/search/ChessWatch` bağlantıları doğrudan uygulama sayfasıyla değiştirilebilir
+- Gizlilik: `https://onurciner.com/chesswatch/privacy-policy/`
+- Gelir modeli: Reklam, analitik ve uygulama içi satın alma yok
+- Veri: Hiçbir kişisel veri toplanmaz; internet ve izin yok. Seçilen seviye/renk ile devam eden oyun kaydı yalnızca saatin özel uygulama deposunda (`internal://app/chesswatch.json`) tutulur; uygulama kaldırılınca silinir.
+- Öne çıkanlar: üç seviye (Basic / Normal / Pro), Beyaz / Siyah / Rastgele renk, tam satranç kuralları (rok, en passant, terfi, şah, mat, pat, 50 hamle, yetersiz materyal, üçlü tekrar), geri al, her hamlede kayıt ve Resume, istifa / yeni oyun / rövanş
+- Kaynak: Uygulama deposu `/Users/onurciner/DevEcoStudioProjects/ChessWatch` (`store_assets/listing.md`, `store_assets/privacy-policy.html`)
 
 ### Bun Rush
 
@@ -329,7 +355,7 @@ bölümünde **Enforce HTTPS** açık olmalıdır.
   amber (`#e07a5f`), Trip Guide için derin petrol mavisi, InstaSave için
   gece moru/pembe, TikTokSave için siyah + turkuaz/pembe,
   VideoSave için siyah + kırmızı/yeşil, XSave için siyah + X mavisi,
-  AquaLog için gece laciverti + su mavisi/yeşil,
+  AquaLog için gece laciverti + su mavisi/yeşil, ChessWatch için koyu orman yeşili + çim yeşili/altın,
   Bun Rush için koyu kahve + hardal/ketçap.
 - **Uygulama dizini:** Ana sayfa hero/hakkımda içermez; ilk ekranda 3 sütunlu grid, kategori filtreleri ve arama görünür.
   Masaüstünde 3, tablette 2, mobilde 1 sütuna düşer; 100+ uygulama için
@@ -360,6 +386,7 @@ sürece AdMob dosyayı kökte arar.
 - [ ] `https://onurciner.com/instasave/privacy/` 200 dönüyor
 - [ ] `https://onurciner.com/videosave/privacy-policy/` 200 dönüyor
 - [ ] `https://onurciner.com/aqualog/privacy-policy/` 200 dönüyor
+- [ ] `https://onurciner.com/chesswatch/privacy-policy/` 200 dönüyor
 - [ ] Yeni uygulama için Play Console / AppGallery Connect gizlilik URL'si güncellendi
 - [ ] Mobilde yatay taşma yok, menü ve galeri çalışıyor
 - [ ] OG görseli 1200×630 ve sosyal önizlemede doğru görünüyor
